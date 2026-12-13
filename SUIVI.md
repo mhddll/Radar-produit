@@ -1,0 +1,78 @@
+# 📅 Plan de lancement et suivi du temps
+
+**Règle :** 3 heures de travail minimum par jour.
+Le temps qui n'est pas fait dans la journée est **reporté au lendemain**.
+Exemple : 20 min faites sur 3 h, il reste 2 h 40 aujourd'hui ; s'il reste 10 min le soir, le lendemain on a 3 h 10 à faire.
+
+**Objectif :** lancer le premier test publicitaire **à partir du 2 janvier** (les pubs coûtent moins cher qu'en décembre).
+Si on est en avance, les jours restants servent au rattrapage et à préparer le produit n°2.
+
+---
+
+## ⏱️ Compteur de temps
+
+| Jour | Date | À faire (3 h + report) | Fait | Reste | Étapes terminées |
+|---|---|---|---|---|---|
+| J1 | 14/12/2026 | 3 h 00 | – | – | – |
+
+---
+
+## ✅ Les étapes
+
+### J1 : valider les 3 produits finalistes (3 h)
+Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, masseur électrique pour le cou.
+- [ ] 1.1 Dans la Bibliothèque publicitaire Meta (facebook.com/ads/library, pays : France), chercher chaque produit. Noter le nombre de pubs actives et depuis combien de temps elles tournent. Une pub active depuis plus de 30 jours est un bon signe. **(45 min)**
+- [ ] 1.2 Sur TikTok (recherche et Creative Center), trouver 3 vidéos par produit et noter leurs vues et leurs commentaires. **(45 min)**
+- [ ] 1.3 Lire les avis clients sur AliExpress et Amazon : noter les 3 plaintes et les 3 compliments qui reviennent le plus pour chaque produit. **(45 min)**
+- [ ] 1.4 Trouver 2 boutiques concurrentes par produit et noter leur prix, leurs offres et leur délai de livraison annoncé. **(30 min)**
+- [ ] 1.5 Mettre à jour les notes dans Radar Produits et classer les produits n°1, n°2 et n°3. **(15 min)**
+
+**À m'envoyer :** pour chaque produit, le nombre de pubs actives, 1 vidéo marquante, la plainte principale, le prix des concurrents et votre classement final.
+
+### J2 : trouver le fournisseur (3 h)
+- [ ] 2.1 Créer un compte gratuit sur CJdropshipping et regarder aussi AliExpress. **(30 min)**
+- [ ] 2.2 Pour le produit n°1, comparer 3 fournisseurs : prix, délai de livraison en France, entrepôt en Europe ou non, notes, certificat CE. **(1 h 15)**
+- [ ] 2.3 Recalculer le vrai coût livré dans Radar Produits. **(30 min)**
+- [ ] 2.4 Décider s'il faut commander un échantillon (environ 20 à 30 €, pris sur le budget). **(15 min)**
+- [ ] 2.5 Faire la même recherche, plus rapidement, pour le produit n°2. **(30 min)**
+
+### J3 : le cadre légal (3 h)
+- [ ] 3.1 Créer la micro-entreprise sur formalites.entreprises.gouv.fr (gratuit). **(1 h 30)**
+- [ ] 3.2 Ouvrir un compte bancaire séparé pour l'activité (il existe des offres gratuites). **(30 min)**
+- [ ] 3.3 Préparer la liste des pages légales : mentions légales, CGV, droit de rétractation de 14 jours, politique de confidentialité. **(45 min)**
+- [ ] 3.4 Établir la liste des mots interdits : aucune promesse de santé (« soigne », « guérit »). **(15 min)**
+
+### J4 : la marque, et le calculateur de budget pub (3 h)
+- [ ] 4.1 Trouver 10 idées de nom de marque, puis vérifier que le nom de domaine, le compte Instagram et le compte TikTok sont libres, et que la marque n'est pas déposée (base gratuite de l'INPI). **(1 h 30)**
+- [ ] 4.2 Créer le logo sur Canva (gratuit). **(1 h)**
+- [ ] 4.3 Tester le calculateur de budget pub que j'ajoute à Radar Produits. **(30 min)**
+
+### J5 : la boutique (3 h)
+- [ ] 5.1 Ouvrir l'essai gratuit Shopify et installer le thème Dawn (gratuit). **(45 min)**
+- [ ] 5.2 Régler la langue, la devise, l'expédition et les taxes. **(45 min)**
+- [ ] 5.3 Ajouter les pages légales préparées au J3. **(45 min)**
+- [ ] 5.4 Configurer les paiements, puis faire une commande test. **(45 min)**
+
+### J6 : la fiche produit n°1 (3 h)
+- [ ] 6.1 Écrire le titre et une description orientée bénéfices. **(1 h)**
+- [ ] 6.2 Préparer 6 à 8 photos et un GIF. **(1 h)**
+- [ ] 6.3 Fixer le prix, l'offre (par ex. 2e produit à -20 %), la FAQ et la garantie. **(1 h)**
+
+### J7 : les vidéos publicitaires (3 h)
+- [ ] 7.1 Écrire 5 accroches de 3 secondes. **(45 min)**
+- [ ] 7.2 Monter 3 vidéos courtes avec CapCut (gratuit). **(2 h)**
+- [ ] 7.3 Vérifier les sous-titres, la musique libre de droits et le format 9:16. **(15 min)**
+
+### J8 : les comptes publicitaires (3 h)
+- [ ] 8.1 Créer le compte Meta Business et le compte publicitaire. **(1 h)**
+- [ ] 8.2 Installer le pixel sur Shopify et tester un achat fictif. **(1 h)**
+- [ ] 8.3 Préparer la campagne de test, sans la lancer. **(1 h)**
+
+### J9 : vérification finale et lancement (3 h, à partir du 2 janvier)
+- [ ] 9.1 Passer une commande test complète. **(45 min)**
+- [ ] 9.2 Relire les pages légales et tous les liens. **(45 min)**
+- [ ] 9.3 Lancer le test : 20 à 30 € par jour pendant 5 jours. **(30 min)**
+- [ ] 9.4 Écrire la règle d'arrêt : environ 2 fois le budget pub max sans vente, alors on coupe. **(1 h)**
+
+### J10 et après : le suivi (30 min de chiffres par jour, puis le produit n°2)
+- [ ] Noter chaque jour les dépenses, le coût par achat et les ventes, puis décider : continuer, ajuster ou arrêter.
