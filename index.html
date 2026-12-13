@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tableau de bord de recherche et d'analyse de produits pour le dropshipping.">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Radar Produits — Analyse dropshipping</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%234f46e5'/><circle cx='50' cy='50' r='28' fill='none' stroke='white' stroke-width='8'/><circle cx='50' cy='50' r='8' fill='white'/></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="entete__contenu">
+      <div class="marque">
+        <span class="marque__logo" aria-hidden="true"></span>
+        <div>
+          <h1 class="marque__nom">Radar Produits</h1>
+          <p class="marque__sous-titre">Recherche &amp; analyse de produits dropshipping</p>
+        </div>
+      </div>
+      <button class="bouton bouton--principal" id="btn-ajouter" type="button">
+        <span aria-hidden="true">＋</span> Ajouter un produit
+      </button>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- Indicateurs clés -->
+    <section class="kpis" aria-label="Indicateurs clés">
+      <div class="kpi"><span class="kpi__libelle">Produits analysés</span><strong class="kpi__valeur" id="kpi-nombre">0</strong></div>
+      <div class="kpi"><span class="kpi__libelle">Potentiel moyen</span><strong class="kpi__valeur" id="kpi-score">—</strong></div>
+      <div class="kpi"><span class="kpi__libelle">Marge nette moyenne</span><strong class="kpi__valeur" id="kpi-marge">—</strong></div>
+      <div class="kpi"><span class="kpi__libelle">Meilleur produit</span><strong class="kpi__valeur kpi__valeur--texte" id="kpi-meilleur">—</strong></div>
+    </section>
+
+    <!-- Barre d'outils -->
+    <section class="outils" aria-label="Recherche et tri">
+      <label class="champ-recherche">
+        <span class="visuellement-cache">Rechercher un produit</span>
+        <input type="search" id="recherche" placeholder="Rechercher un produit…" autocomplete="off">
+      </label>
+      <label class="selecteur">
+        <span>Trier par</span>
+        <select id="tri">
+          <option value="potentiel">Potentiel (meilleur d'abord)</option>
+          <option value="margeNette">Marge nette (€)</option>
+          <option value="margePct">Marge nette (%)</option>
+          <option value="prixCroissant">Prix de vente (croissant)</option>
+          <option value="recents">Plus récents</option>
+          <option value="nom">Nom (A → Z)</option>
+        </select>
+      </label>
+      <button class="bouton bouton--secondaire" id="btn-comparer" type="button" disabled>
+        Comparer (<span id="nb-selection">0</span>)
+      </button>
+    </section>
+    <p class="astuce" id="astuce-comparaison">Astuce : cochez « Comparer » sur 2 à 4 produits pour les mettre côte à côte.</p>
+
+    <!-- Liste des produits -->
+    <section id="liste-produits" class="grille" aria-live="polite"></section>
+
+    <!-- État vide -->
+    <section id="etat-vide" class="etat-vide" hidden>
+      <div class="etat-vide__icone" aria-hidden="true">📦</div>
+      <h2>Aucun produit pour l’instant</h2>
+      <p>Ajoutez votre premier produit à analyser, ou chargez quelques exemples pour découvrir l’outil.</p>
+      <div class="etat-vide__actions">
+        <button class="bouton bouton--principal" type="button" data-action="ajouter">Ajouter un produit</button>
+        <button class="bouton bouton--secondaire" type="button" data-action="exemples">Charger des exemples</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="pied__actions">
+      <button class="bouton bouton--lien" id="btn-exporter" type="button">Exporter (sauvegarde)</button>
+      <label class="bouton bouton--lien" for="fichier-import">Importer une sauvegarde</label>
+      <input type="file" id="fichier-import" accept="application/json,.json" hidden>
+      <button class="bouton bouton--lien" id="btn-exemples" type="button">Ajouter des exemples</button>
+      <button class="bouton bouton--lien bouton--danger-texte" id="btn-tout-effacer" type="button">Tout effacer</button>
+    </div>
+    <p class="pied__note">Vos données sont enregistrées uniquement dans ce navigateur. Pensez à exporter une sauvegarde régulièrement.</p>
+  </footer>
+
+  <!-- Formulaire d'ajout / modification -->
+  <dialog id="fenetre-produit" class="fenetre" aria-labelledby="titre-formulaire">
+    <form id="formulaire-produit" class="formulaire" novalidate>
+      <div class="fenetre__entete">
+        <h2 id="titre-formulaire">Ajouter un produit</h2>
+        <button type="button" class="bouton-icone" data-fermer aria-label="Fermer">✕</button>
+      </div>
+
+      <div class="formulaire__corps">
+        <div class="formulaire__colonnes">
+          <div class="formulaire__saisie">
+            <fieldset>
+              <legend>1. Le produit</legend>
+              <label class="champ">
+                <span>Nom du produit *</span>
+                <input name="nom" required maxlength="120" placeholder="Ex. Lampe galaxie projecteur">
+                <small class="erreur" data-erreur="nom"></small>
+              </label>
+              <label class="champ">
+                <span>Lien fournisseur</span>
+                <input name="lienFournisseur" type="url" inputmode="url" placeholder="https://…">
+                <small class="erreur" data-erreur="lienFournisseur"></small>
+              </label>
+              <div class="champ">
+                <span>Photo</span>
+                <div class="photo-saisie">
+                  <img id="apercu-photo" class="photo-saisie__apercu" alt="" hidden>
+                  <div class="photo-saisie__options">
+                    <input name="photoUrl" type="url" inputmode="url" placeholder="Coller l’adresse d’une image (https://…)">
+                    <label class="bouton bouton--secondaire bouton--petit">
+                      Choisir une photo sur l’appareil
+                      <input type="file" id="photo-fichier" accept="image/*" hidden>
+                    </label>
+                    <button type="button" class="bouton bouton--lien bouton--petit" id="btn-retirer-photo" hidden>Retirer la photo</button>
+                  </div>
+                </div>
+              </div>
+              <label class="champ">
+                <span>Catégorie</span>
+                <input name="categorie" maxlength="60" placeholder="Ex. Maison, Beauté, Animaux…" list="categories">
+                <datalist id="categories">
+                  <option value="Maison"><option value="Beauté"><option value="Animaux"><option value="Sport">
+                  <option value="High-tech"><option value="Cuisine"><option value="Bébé"><option value="Auto"><option value="Mode">
+                </datalist>
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>2. Les coûts (par vente)</legend>
+              <div class="grille-champs">
+                <label class="champ">
+                  <span>Prix fournisseur (€) *</span>
+                  <input name="prixFournisseur" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0,00" required>
+                  <small class="erreur" data-erreur="prixFournisseur"></small>
+                </label>
+                <label class="champ">
+                  <span>Frais de livraison (€)</span>
+                  <input name="livraison" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0,00">
+                </label>
+                <label class="champ">
+                  <span>Pub estimée par vente (€)</span>
+                  <input name="pubParVente" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ex. 8,00">
+                  <small class="aide">Coût publicitaire moyen pour obtenir une commande.</small>
+                </label>
+                <label class="champ">
+                  <span>Autres frais (€)</span>
+                  <input name="autresFrais" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Emballage, appli…">
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>3. Le prix de vente</legend>
+              <div class="grille-champs">
+                <label class="champ">
+                  <span>Marge nette visée (%)</span>
+                  <input name="margeCible" type="number" min="0" max="90" step="1" inputmode="decimal" placeholder="30">
+                </label>
+                <label class="champ">
+                  <span>Votre prix de vente (€)</span>
+                  <input name="prixVente" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Vide = prix conseillé">
+                </label>
+              </div>
+              <details class="avance">
+                <summary>Frais de paiement (avancé)</summary>
+                <div class="grille-champs">
+                  <label class="champ">
+                    <span>Commission (%)</span>
+                    <input name="fraisPaiementPct" type="number" min="0" max="20" step="0.1" inputmode="decimal" placeholder="2,9">
+                  </label>
+                  <label class="champ">
+                    <span>Frais fixe par commande (€)</span>
+                    <input name="fraisPaiementFixe" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0,30">
+                  </label>
+                </div>
+              </details>
+            </fieldset>
+
+            <fieldset>
+              <legend>4. Votre évaluation (1 à 5)</legend>
+              <div id="criteres" class="criteres"></div>
+            </fieldset>
+
+            <label class="champ">
+              <span>Notes personnelles</span>
+              <textarea name="notes" rows="3" maxlength="1000" placeholder="Idées d’angle marketing, concurrents repérés…"></textarea>
+            </label>
+          </div>
+
+          <!-- Aperçu en direct -->
+          <aside class="apercu" aria-live="polite" aria-label="Aperçu des calculs">
+            <h3 class="apercu__titre">Aperçu en direct</h3>
+            <div class="apercu__score" id="apercu-score"></div>
+            <dl class="apercu__chiffres" id="apercu-chiffres"></dl>
+          </aside>
+        </div>
+      </div>
+
+      <div class="fenetre__pied">
+        <button type="button" class="bouton bouton--secondaire" data-fermer>Annuler</button>
+        <button type="submit" class="bouton bouton--principal" id="btn-enregistrer">Enregistrer</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Détail d'un produit -->
+  <dialog id="fenetre-detail" class="fenetre" aria-labelledby="titre-detail">
+    <div class="fenetre__entete">
+      <h2 id="titre-detail">Détail du produit</h2>
+      <button type="button" class="bouton-icone" data-fermer aria-label="Fermer">✕</button>
+    </div>
+    <div class="formulaire__corps" id="contenu-detail"></div>
+  </dialog>
+
+  <!-- Comparaison -->
+  <dialog id="fenetre-comparaison" class="fenetre fenetre--large" aria-labelledby="titre-comparaison">
+    <div class="fenetre__entete">
+      <h2 id="titre-comparaison">Comparaison des produits</h2>
+      <button type="button" class="bouton-icone" data-fermer aria-label="Fermer">✕</button>
+    </div>
+    <div class="formulaire__corps">
+      <p class="aide">La meilleure valeur de chaque ligne est mise en évidence <span class="meilleur-exemple">★</span>.</p>
+      <div class="tableau-defilant" id="contenu-comparaison"></div>
+    </div>
+  </dialog>
+
+  <div id="notification" class="notification" role="status" hidden></div>
+
+  <script src="js/calculs.js"></script>
+  <script src="js/stockage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
