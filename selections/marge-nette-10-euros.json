@@ -1,0 +1,319 @@
+{
+  "produits": [
+    {
+      "id": "sel10-1",
+      "creeLe": 1797202914059,
+      "nom": "Épilateur lumière pulsée (IPL) maison",
+      "categorie": "Beauté",
+      "prixFournisseur": 24,
+      "livraison": 7,
+      "prixVente": 89.9,
+      "pubParVente": 22,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 4,
+        "probleme": 5,
+        "demande": 4,
+        "concurrence": 2,
+        "logistique": 4
+      },
+      "notes": "Panier élevé, forte valeur perçue. Exiger CE + notice FR ; pas d’allégation « définitif ».",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-2",
+      "creeLe": 1797202914060,
+      "nom": "Masque LED luminothérapie visage",
+      "categorie": "Beauté",
+      "prixFournisseur": 21,
+      "livraison": 7,
+      "prixVente": 79.9,
+      "pubParVente": 18,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 5,
+        "probleme": 3,
+        "demande": 4,
+        "concurrence": 2,
+        "logistique": 4
+      },
+      "notes": "Très visuel en vidéo. Vérifier CE ; rester sur des allégations cosmétiques.",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-3",
+      "creeLe": 1797202914061,
+      "nom": "Mini vidéoprojecteur portable (type smart 720p)",
+      "categorie": "High-tech",
+      "prixFournisseur": 36,
+      "livraison": 8,
+      "prixVente": 109.9,
+      "pubParVente": 24,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 5,
+        "probleme": 3,
+        "demande": 4,
+        "concurrence": 2,
+        "logistique": 3
+      },
+      "notes": "Marge confortable mais SAV/retours plus fréquents : tester 2-3 échantillons.",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-4",
+      "creeLe": 1797202914062,
+      "nom": "Lunettes de massage des yeux chauffantes",
+      "categorie": "Bien-être",
+      "prixFournisseur": 15,
+      "livraison": 5,
+      "prixVente": 54.9,
+      "pubParVente": 14,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 4,
+        "probleme": 4,
+        "demande": 3,
+        "concurrence": 3,
+        "logistique": 4
+      },
+      "notes": "Angle fatigue des écrans / migraines (sans allégation médicale).",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-5",
+      "creeLe": 1797202914063,
+      "nom": "Mini pistolet de massage",
+      "categorie": "Sport",
+      "prixFournisseur": 13,
+      "livraison": 5,
+      "prixVente": 49.9,
+      "pubParVente": 14,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 3,
+        "probleme": 4,
+        "demande": 4,
+        "concurrence": 2,
+        "logistique": 4
+      },
+      "notes": "Concurrence forte : se différencier par le pack (étui + 4 embouts).",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-6",
+      "creeLe": 1797202914064,
+      "nom": "Lampe réveil simulateur d’aube",
+      "categorie": "Maison",
+      "prixFournisseur": 12,
+      "livraison": 6,
+      "prixVente": 49.9,
+      "pubParVente": 13,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 4,
+        "probleme": 4,
+        "demande": 4,
+        "concurrence": 3,
+        "logistique": 4
+      },
+      "notes": "Très bon en automne/hiver (dépression saisonnière, réveils difficiles).",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-7",
+      "creeLe": 1797202914065,
+      "nom": "Brosse lissante chauffante",
+      "categorie": "Beauté",
+      "prixFournisseur": 10,
+      "livraison": 5,
+      "prixVente": 44.9,
+      "pubParVente": 13,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 4,
+        "probleme": 4,
+        "demande": 4,
+        "concurrence": 2,
+        "logistique": 4
+      },
+      "notes": "Démonstration avant/après très efficace. Prise UE obligatoire.",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-8",
+      "creeLe": 1797202914066,
+      "nom": "Fontaine à eau pour chat silencieuse",
+      "categorie": "Animaux",
+      "prixFournisseur": 11,
+      "livraison": 6,
+      "prixVente": 44.9,
+      "pubParVente": 12,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 3,
+        "probleme": 4,
+        "demande": 4,
+        "concurrence": 3,
+        "logistique": 3
+      },
+      "notes": "Les propriétaires de chats rachètent les filtres : upsell récurrent.",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-9",
+      "creeLe": 1797202914067,
+      "nom": "Caméra Wi-Fi intérieure bébé / animaux",
+      "categorie": "High-tech",
+      "prixFournisseur": 12,
+      "livraison": 5,
+      "prixVente": 44.9,
+      "pubParVente": 12,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 3,
+        "probleme": 5,
+        "demande": 4,
+        "concurrence": 2,
+        "logistique": 4
+      },
+      "notes": "Choisir un modèle avec appli connue et stable (Tuya / Smart Life).",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-10",
+      "creeLe": 1797202914068,
+      "nom": "Aspirateur de voiture sans fil",
+      "categorie": "Auto",
+      "prixFournisseur": 13,
+      "livraison": 6,
+      "prixVente": 44.9,
+      "pubParVente": 12,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 3,
+        "probleme": 4,
+        "demande": 3,
+        "concurrence": 3,
+        "logistique": 3
+      },
+      "notes": "Bon cadeau ; vendre en pack avec embouts et sacoche.",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-11",
+      "creeLe": 1797202914069,
+      "nom": "Ceinture chauffante et massante (règles / dos)",
+      "categorie": "Bien-être",
+      "prixFournisseur": 9,
+      "livraison": 4,
+      "prixVente": 39.9,
+      "pubParVente": 11,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 3,
+        "probleme": 5,
+        "demande": 4,
+        "concurrence": 3,
+        "logistique": 5
+      },
+      "notes": "Cible claire, besoin récurrent. Pas d’allégation médicale.",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-12",
+      "creeLe": 1797202914070,
+      "nom": "Masseur cervical électrique (cou)",
+      "categorie": "Bien-être",
+      "prixFournisseur": 8,
+      "livraison": 4,
+      "prixVente": 39.9,
+      "pubParVente": 12,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 4,
+        "probleme": 4,
+        "demande": 4,
+        "concurrence": 2,
+        "logistique": 5
+      },
+      "notes": "Les modèles EMS sont très copiés : soigner les créas vidéo.",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-13",
+      "creeLe": 1797202914071,
+      "nom": "Tapis d’acupression + coussin",
+      "categorie": "Bien-être",
+      "prixFournisseur": 9,
+      "livraison": 7,
+      "prixVente": 39.9,
+      "pubParVente": 10,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 3,
+        "probleme": 4,
+        "demande": 3,
+        "concurrence": 3,
+        "logistique": 3
+      },
+      "notes": "Colis volumineux : vérifier le tarif de livraison réel.",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-14",
+      "creeLe": 1797202914072,
+      "nom": "Mini imprimante thermique sans encre",
+      "categorie": "Bureau",
+      "prixFournisseur": 12,
+      "livraison": 4,
+      "prixVente": 39.9,
+      "pubParVente": 11,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 4,
+        "probleme": 3,
+        "demande": 4,
+        "concurrence": 3,
+        "logistique": 5
+      },
+      "notes": "Cible étudiants / bullet journal ; upsell rouleaux de papier.",
+      "lienFournisseur": "",
+      "photo": ""
+    },
+    {
+      "id": "sel10-15",
+      "creeLe": 1797202914073,
+      "nom": "Traceur Bluetooth compatible « Localiser » (pack de 2)",
+      "categorie": "High-tech",
+      "prixFournisseur": 6,
+      "livraison": 3,
+      "prixVente": 29.9,
+      "pubParVente": 9,
+      "autresFrais": 1,
+      "criteres": {
+        "waouh": 3,
+        "probleme": 5,
+        "demande": 4,
+        "concurrence": 2,
+        "logistique": 5
+      },
+      "notes": "Vendre en pack de 2 ou 4 pour monter le panier. Vérifier la compatibilité réelle.",
+      "lienFournisseur": "",
+      "photo": ""
+    }
+  ]
+}
