@@ -137,3 +137,9 @@ Piste pour le produit n°2 : le masque de nuit en soie.
 | Lampe réveil | ⭐⭐ Moyenne (36 ventes) | 36,99 € | Objection « ça ne réveille pas » |
 
 **Leçon :** les prix de vente notés dans Radar Produits étaient trop optimistes. Il faut toujours partir du prix du marché.
+
+### J1, étape 1.3 : avis clients (14/12)
+**Masseur cou : ALLJOY Masseur Cervical (Amazon.fr)**, note de **4,2/5 sur 4 410 évaluations** (5 ★ : 63 %, 4 ★ : 17 %, 3 ★ : 8 %, 2 ★ : 4 %, 1 ★ : 8 %).
+- ✅ Ce que les clients aiment : l'efficacité (29 mentions), la qualité (24), le prix (12), la chaleur (11), la facilité d'utilisation et le confort. Exemple : « Trop bien, tous les soirs 15 min depuis l'achat ».
+- ❌ Plaintes : **durabilité** (« le produit est tombé en panne », « je veux appliquer mes garanties »), **vendeur qui ne répond pas** aux réclamations (avis allemand), **matière et boîte bas de gamme** et inconfort (avis espagnol, acheté comme cadeau), **vidéos générées par IA trompeuses sur la taille**, et un massage limité à la zone du cou.
+- 👉 Pour nos pubs et notre boutique : **une garantie d'au moins 1 an et un service client réactif**, **un bel emballage cadeau**, **de vraies vidéos** (pas d'IA, taille réelle visible), et une promesse honnête : cou et épaules.
