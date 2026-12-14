@@ -13,7 +13,7 @@ Si on est en avance, les jours restants servent au rattrapage et à préparer le
 
 | Jour | Date | À faire (3 h + report) | Fait | Reste | Étapes terminées |
 |---|---|---|---|---|---|
-| J1 | 14/12/2026 | 3 h 00 | ≈ 25 min (16 h 40 → 17 h 05, à confirmer) | ≈ 2 h 35 | 1.1 |
+| J1 | 14/12/2026 | 3 h 00 | ≈ 50 min (16 h 40 → 17 h 30) | ≈ 2 h 10 | 1.1, 1.2 |
 
 ---
 
@@ -22,7 +22,7 @@ Si on est en avance, les jours restants servent au rattrapage et à préparer le
 ### J1 : valider les 3 produits finalistes (3 h)
 Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, masseur électrique pour le cou.
 - [x] 1.1 Dans la Bibliothèque publicitaire Meta (facebook.com/ads/library, pays : France), chercher chaque produit. Noter le nombre de pubs actives et depuis combien de temps elles tournent. Une pub active depuis plus de 30 jours est un bon signe. **(45 min)**
-- [ ] 1.2 Sur TikTok (recherche et Creative Center), trouver 3 vidéos par produit et noter leurs vues et leurs commentaires. **(45 min)**
+- [x] 1.2 Sur TikTok (recherche et Creative Center), trouver 3 vidéos par produit et noter leurs vues et leurs commentaires. **(45 min)**
 - [ ] 1.3 Lire les avis clients sur AliExpress et Amazon : noter les 3 plaintes et les 3 compliments qui reviennent le plus pour chaque produit. **(45 min)**
 - [ ] 1.4 Trouver 2 boutiques concurrentes par produit et noter leur prix, leurs offres et leur délai de livraison annoncé. **(30 min)**
 - [ ] 1.5 Mettre à jour les notes dans Radar Produits et classer les produits n°1, n°2 et n°3. **(15 min)**
@@ -122,3 +122,18 @@ Piste pour le produit n°2 : le masque de nuit en soie.
 - ⚠️ **Guerre des prix :** la ceinture est vendue **14,25 €** (au lieu de 15 €), et une vidéo annonce « la ceinture vient de passer de 15 à 11 € ». Une autre offre est à 26,59 €. Sur Meta, en revanche, Decathlon et Kocodo vendent autour de 40 €.
 - Accroches qui marchent : **« POV : jour 1 de tes règles et t'as un oral à 9 h »**, « Les douleurs de 🩸 horrible ».
 - **Conclusion :** c'est le produit le plus demandé, mais il est devenu courant et bon marché sur TikTok. Le prix de 39,90 € n'est tenable que sur Meta, avec une marque et une offre fortes, ou en baissant le prix (24,90 à 29,90 €) si le fournisseur est assez bon marché (à vérifier au J2).
+
+**Masseur cou** (recherche « masseur cervical »), ⚡ **la grande surprise**
+- Le **masseur shiatsu chauffant** (coussin noir à lumières rouges) affiche **8 300 ventes** (4,3 ★, à partir de 30,94 €, 24,75 € avec coupons) et **5 400 ventes** (4,2 ★, 30,74 €, 24,59 € avec coupons) pour deux offres.
+- Les vidéos sont très populaires : 3,6 K, 3,4 K, 2,1 K et 1,7 K likes. Accroche : « POV : plus besoin de demander un massage à qui que ce soit ».
+- Le masseur « petites mains » (vert, très viral) affiche 553 ventes, entre 15,99 € et 29 €.
+- **Conclusion :** sur Meta les signaux étaient faibles, mais **sur TikTok la demande est énorme**, la plus forte des 3 produits. Le produit se vend surtout sur TikTok Shop. Prix du marché : **25 à 31 €**.
+
+### 🏁 Classement après l'étape 1.2 (Meta + TikTok)
+| Produit | Demande | Prix du marché | Point d'attention |
+|---|---|---|---|
+| Masseur cou (shiatsu) | ⭐⭐⭐ Très forte (plus de 13 000 ventes sur TikTok Shop) | 25 à 31 € | Prix d'achat à vérifier (J2) |
+| Ceinture chauffante | ⭐⭐⭐ Forte (896 ventes) | 11 à 15 € sur TikTok, environ 40 € sur Meta | Guerre des prix |
+| Lampe réveil | ⭐⭐ Moyenne (36 ventes) | 36,99 € | Objection « ça ne réveille pas » |
+
+**Leçon :** les prix de vente notés dans Radar Produits étaient trop optimistes. Il faut toujours partir du prix du marché.
