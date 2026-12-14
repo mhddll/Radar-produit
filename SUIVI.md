@@ -187,3 +187,7 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 - ⭐ **Candidat A : « Cervical spine kneading… » à 11,11 $ (≈ 10,50 €), 228 boutiques l'utilisent**. C'est le vrai modèle shiatsu en U avec poignées (celui de TikTok). Il a un câble, donc il se branche probablement sur secteur ou voiture, à vérifier.
 - Candidat B : « Electric Neck And Shoulder » coussin cervical à 8,97 $ (≈ 8,50 €), 10 boutiques. Moins vendeur en vidéo.
 - **À vérifier sur la fiche du candidat A :** frais et délai de livraison vers la France, entrepôt en Europe, prise EU fournie, CE, avis.
+- **Fiche du candidat A (vue à 23 h 38)** : fournisseur PREMIUMGOODS, 4,9/5, 7 ans d'existence, « No Disputes », 11 976 en stock à l'usine. Variant par défaut en **prise AU, il faudra une prise EU**. Appareil sur secteur.
+  - Vers la **France** (CJPacket Sensitive, depuis l'entrepôt Chine) : livraison 28,32 $ + douane 5,80 $ = **34,12 $**. **Total 45,23 $ (≈ 42 €)**.
+  - ❌ **Avec ce mode d'envoi, ce n'est pas rentable** pour une vente à 34,90 €. Colis lourd et électrique, d'où le mode « Sensitive ».
+  - **À faire au J2 :** regarder les autres modes d'envoi, le poids, un entrepôt en Europe (FR/DE) ; comparer avec le coussin à 8,97 $ et AliExpress ; sinon passer à la ceinture (n°2), qui est plus légère.
