@@ -13,7 +13,7 @@ Si on est en avance, les jours restants servent au rattrapage et à préparer le
 
 | Jour | Date | À faire (3 h + report) | Fait | Reste | Étapes terminées |
 |---|---|---|---|---|---|
-| J1 | 14/12/2026 | 3 h 00 | ≈ 1 h 10 (16 h 40 → 17 h 40, puis 19 h 10 → …) | ≈ 1 h 50 | J1 terminé (1.1 à 1.5), on avance sur J2 |
+| J1 | 14/12/2026 | 3 h 00 | ≈ 1 h 40 (16 h 40 → 17 h 40, 21 h 40 → 22 h 00, 23 h 30 → 23 h 40) | ≈ 1 h 20 → reporté au J2 | J1 terminé (1.1 à 1.5) ; 2.1 fait (compte CJ) |
 
 ---
 
@@ -30,7 +30,7 @@ Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, mas
 **À m'envoyer :** pour chaque produit, le nombre de pubs actives, 1 vidéo marquante, la plainte principale, le prix des concurrents et votre classement final.
 
 ### J2 : trouver le fournisseur (3 h)
-- [ ] 2.1 Créer un compte gratuit sur CJdropshipping et regarder aussi AliExpress. **(30 min)**
+- [x] 2.1 Créer un compte gratuit sur CJdropshipping et regarder aussi AliExpress. **(30 min)**
 - [ ] 2.2 Pour le produit n°1, comparer 3 fournisseurs : prix, délai de livraison en France, entrepôt en Europe ou non, notes, certificat CE. **(1 h 15)**
 - [ ] 2.3 Recalculer le vrai coût livré dans Radar Produits. **(30 min)**
 - [ ] 2.4 Décider s'il faut commander un échantillon (environ 20 à 30 €, pris sur le budget). **(15 min)**
@@ -180,3 +180,10 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 | Ceinture | 39,90 € | **29,90 €** | ≈ 3,70 € ⚠️ |
 | Lampe réveil | 49,90 € | **39,90 €** | ≈ 6,40 € |
 👉 Avec les vrais prix, **les marges fondent**. Le **prix d'achat fournisseur (J2) est décisif** : il faut le trouver bien plus bas que nos estimations (12, 13 et 18 € livrés).
+
+### J2, étape 2.1/2.2 : recherche sur CJdropshipping (14/12, soir)
+- Compte CJ créé. Recherches « shiatsu neck massager » et « shiatsu kneading massager heat ».
+- ❌ À écarter : colliers EMS / « impulsions » (4–5 $, promesses santé), patchs, masseurs mains/pieds/genoux (trop chers ou hors sujet).
+- ⭐ **Candidat A : « Cervical spine kneading… » à 11,11 $ (≈ 10,50 €), 228 boutiques l'utilisent**. C'est le vrai modèle shiatsu en U avec poignées (celui de TikTok). Il a un câble, donc il se branche probablement sur secteur ou voiture, à vérifier.
+- Candidat B : « Electric Neck And Shoulder » coussin cervical à 8,97 $ (≈ 8,50 €), 10 boutiques. Moins vendeur en vidéo.
+- **À vérifier sur la fiche du candidat A :** frais et délai de livraison vers la France, entrepôt en Europe, prise EU fournie, CE, avis.
