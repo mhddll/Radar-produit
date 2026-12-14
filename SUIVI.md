@@ -13,7 +13,7 @@ Si on est en avance, les jours restants servent au rattrapage et à préparer le
 
 | Jour | Date | À faire (3 h + report) | Fait | Reste | Étapes terminées |
 |---|---|---|---|---|---|
-| J1 | 14/12/2026 | 3 h 00 | ≈ 1 h 05 (16 h 40 → 17 h 40, puis 19 h 10 → …) | ≈ 1 h 55 | 1.1, 1.2, 1.3, 1.4 |
+| J1 | 14/12/2026 | 3 h 00 | ≈ 1 h 10 (16 h 40 → 17 h 40, puis 19 h 10 → …) | ≈ 1 h 50 | J1 terminé (1.1 à 1.5), on avance sur J2 |
 
 ---
 
@@ -25,7 +25,7 @@ Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, mas
 - [x] 1.2 Sur TikTok (recherche et Creative Center), trouver 3 vidéos par produit et noter leurs vues et leurs commentaires. **(45 min)**
 - [x] 1.3 Lire les avis clients sur AliExpress et Amazon : noter les 3 plaintes et les 3 compliments qui reviennent le plus pour chaque produit. **(45 min)**
 - [x] 1.4 Trouver 2 boutiques concurrentes par produit et noter leur prix, leurs offres et leur délai de livraison annoncé. **(30 min)**
-- [ ] 1.5 Mettre à jour les notes dans Radar Produits et classer les produits n°1, n°2 et n°3. **(15 min)**
+- [x] 1.5 Mettre à jour les notes dans Radar Produits et classer les produits n°1, n°2 et n°3. **(15 min)**
 
 **À m'envoyer :** pour chaque produit, le nombre de pubs actives, 1 vidéo marquante, la plainte principale, le prix des concurrents et votre classement final.
 
@@ -168,3 +168,15 @@ Piste pour le produit n°2 : le masque de nuit en soie.
 - **Remises par quantité :** -15 % pour 1 article, **-36 % pour 2**, **-46 % pour 3 ou plus** (code NOEL2026). Elles font augmenter le montant de chaque commande.
 - Angle cadeau : « Offrez un dos bien droit ».
 - 💡 **Leur stratégie : une boutique sur une thématique** (le dos), avec plusieurs produits liés. Pour nous, ça pourrait donner **une boutique « chaleur et détente »** : ceinture, masseur cou et masque de nuit, chaque produit faisant vendre les autres.
+
+### ✅ J1, étape 1.5 : DÉCISION (14/12, validée par l'utilisateur)
+**Produit n°1 : le masseur cou (shiatsu chauffant).** Produit n°2 : la ceinture chauffante. Produit n°3 : la lampe réveil. Piste pour plus tard : le masque de nuit en soie.
+Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs produits liés.
+
+**Prix réalistes (prix du marché) et marges recalculées** (coûts estimés avant le J2) :
+| Produit | Ancien prix | Nouveau prix | Marge nette estimée |
+|---|---|---|---|
+| Masseur cou | 39,90 € | **34,90 €** | ≈ 8,60 € |
+| Ceinture | 39,90 € | **29,90 €** | ≈ 3,70 € ⚠️ |
+| Lampe réveil | 49,90 € | **39,90 €** | ≈ 6,40 € |
+👉 Avec les vrais prix, **les marges fondent**. Le **prix d'achat fournisseur (J2) est décisif** : il faut le trouver bien plus bas que nos estimations (12, 13 et 18 € livrés).
