@@ -89,3 +89,10 @@ Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, mas
 - **Coozyz** (coozyz.com) : une bouillotte électrique avec ceinture (concurrent indirect), note 4,7 ★.
 - **Conclusion :** la demande est confirmée et plusieurs dropshippers font de la pub. L'angle « règles » est déjà pris. Pistes pour se démarquer : le dos et le travail, un pack, ou un modèle différent.
 - Reste à faire : les dates de début des pubs Kocodo et Helya (+30 jours ?), puis la même recherche pour la lampe réveil et le masseur cou.
+
+**Lampe réveil simulateur d'aube** : les recherches « réveil lumière » (970) et « réveil lumineux » (220) ne donnent que des résultats hors sujet. L'expression exacte **« simulateur d'aube » donne seulement 29 résultats**.
+- **Morphée** (morphee.co, une marque française établie) : réveil « SUN » (simulateur d'aube et voix douce), pub lancée le **15/10**, soit plus de 60 jours, avec **plusieurs versions**. La pub marche. Style de vidéo : « POV : j'ai trouvé un réveil révolutionnaire ».
+- **Tonies** (Toniebox 2) : une grande marque pour enfants, active depuis le 06/05 avec 6 pubs.
+- **Conclusion :** **peu de concurrence**, et aucun dropshipper repéré. Le produit se vend (Morphée), mais face à des marques installées. C'est une opportunité, à confirmer avec TikTok à l'étape 1.2.
+
+**💡 Idée pour le produit n°2 : masque de nuit en soie** (Elen Loré, elenlore.com). Pub lancée le **07/07/2026** (plus de 5 mois) avec plusieurs versions : c'est très rentable. Argument : « 90 nuits d'essai sans risque », avec des comparaisons avant/après. Le produit est léger, pas fragile et peu cher.
