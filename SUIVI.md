@@ -76,3 +76,16 @@ Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, mas
 
 ### J10 et après : le suivi (30 min de chiffres par jour, puis le produit n°2)
 - [ ] Noter chaque jour les dépenses, le coût par achat et les ventes, puis décider : continuer, ajuster ou arrêter.
+
+---
+
+## 📝 Notes de recherche
+
+### J1, étape 1.1 : Bibliothèque publicitaire Meta (14/12)
+**Ceinture chauffante et massante** : environ 110 résultats pour « ceinture chauffante » (France). Une partie est hors sujet.
+- **Decathlon** vend une ceinture de massage chauffante à **39,99 €** (au lieu de 54,99 €), pub lancée le 25/11. ⚠️ C'est le même prix que celui prévu (39,90 €) : il faudra se différencier.
+- **Kocodo** (kocodo.fr), une boutique à produit unique : l'angle « règles douloureuses », la pub s'adresse **à l'homme qui l'offre** (« Offre-lui… »), avec une vidéo filmée au téléphone façon témoignage, **-50 % sur la 2e** et livraison offerte.
+- **Helya Paris** (helyaparis.com) : l'angle « chaleur et massage au quotidien », code **-20 %** et livraison offerte, avec une vidéo.
+- **Coozyz** (coozyz.com) : une bouillotte électrique avec ceinture (concurrent indirect), note 4,7 ★.
+- **Conclusion :** la demande est confirmée et plusieurs dropshippers font de la pub. L'angle « règles » est déjà pris. Pistes pour se démarquer : le dos et le travail, un pack, ou un modèle différent.
+- Reste à faire : les dates de début des pubs Kocodo et Helya (+30 jours ?), puis la même recherche pour la lampe réveil et le masseur cou.
