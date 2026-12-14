@@ -13,7 +13,7 @@ Si on est en avance, les jours restants servent au rattrapage et à préparer le
 
 | Jour | Date | À faire (3 h + report) | Fait | Reste | Étapes terminées |
 |---|---|---|---|---|---|
-| J1 | 14/12/2026 | 3 h 00 | – | – | – |
+| J1 | 14/12/2026 | 3 h 00 | ≈ 25 min (16 h 40 → 17 h 05, à confirmer) | ≈ 2 h 35 | 1.1 |
 
 ---
 
@@ -21,7 +21,7 @@ Si on est en avance, les jours restants servent au rattrapage et à préparer le
 
 ### J1 : valider les 3 produits finalistes (3 h)
 Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, masseur électrique pour le cou.
-- [ ] 1.1 Dans la Bibliothèque publicitaire Meta (facebook.com/ads/library, pays : France), chercher chaque produit. Noter le nombre de pubs actives et depuis combien de temps elles tournent. Une pub active depuis plus de 30 jours est un bon signe. **(45 min)**
+- [x] 1.1 Dans la Bibliothèque publicitaire Meta (facebook.com/ads/library, pays : France), chercher chaque produit. Noter le nombre de pubs actives et depuis combien de temps elles tournent. Une pub active depuis plus de 30 jours est un bon signe. **(45 min)**
 - [ ] 1.2 Sur TikTok (recherche et Creative Center), trouver 3 vidéos par produit et noter leurs vues et leurs commentaires. **(45 min)**
 - [ ] 1.3 Lire les avis clients sur AliExpress et Amazon : noter les 3 plaintes et les 3 compliments qui reviennent le plus pour chaque produit. **(45 min)**
 - [ ] 1.4 Trouver 2 boutiques concurrentes par produit et noter leur prix, leurs offres et leur délai de livraison annoncé. **(30 min)**
@@ -96,3 +96,15 @@ Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, mas
 - **Conclusion :** **peu de concurrence**, et aucun dropshipper repéré. Le produit se vend (Morphée), mais face à des marques installées. C'est une opportunité, à confirmer avec TikTok à l'étape 1.2.
 
 **💡 Idée pour le produit n°2 : masque de nuit en soie** (Elen Loré, elenlore.com). Pub lancée le **07/07/2026** (plus de 5 mois) avec plusieurs versions : c'est très rentable. Argument : « 90 nuits d'essai sans risque », avec des comparaisons avant/après. Le produit est léger, pas fragile et peu cher.
+
+**Masseur cou** : « masseur cou » donne 0 résultat, « masseur cervical » 6 résultats et « masseur nuque » 2 résultats.
+- **Monde Electro** (boutique généraliste) : masseur cervical chauffant sans fil, pub lancée le 07/12 (récente), -50 % pour les fêtes, vidéo façon témoignage (« hier soir j'ai utilisé… sur ma nuque après 8 h »).
+- **Anodyne.fr** : masseur nuque et épaules, pub lancée le 13/12 (moins de 100 impressions, test en cours), angle « bureau / ordinateur », garantie 30 jours.
+- **NOVA Select LAB** (du 02/12 au 03/12) et **Kyrioss** (du 20/12/2025 au 22/12/2025) : **pubs arrêtées après 1 à 2 jours**, ce sont des tests ratés.
+- **Conclusion :** des boutiques testent ce produit, mais **aucune pub gagnante qui dure**. C'est un signal faible, donc un risque plus élevé.
+
+### 🏁 Classement après l'étape 1.1
+1. **Lampe réveil** : peu de concurrence, demande prouvée (Morphée).
+2. **Ceinture chauffante** : demande prouvée, mais plus de concurrence (Decathlon à 39,99 €, Kocodo, Helya).
+3. **Masseur cou** : aucune pub gagnante repérée, plusieurs tests abandonnés.
+Piste pour le produit n°2 : le masque de nuit en soie.
