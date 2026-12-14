@@ -108,3 +108,11 @@ Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, mas
 2. **Ceinture chauffante** : demande prouvée, mais plus de concurrence (Decathlon à 39,99 €, Kocodo, Helya).
 3. **Masseur cou** : aucune pub gagnante repérée, plusieurs tests abandonnés.
 Piste pour le produit n°2 : le masque de nuit en soie.
+
+### J1, étape 1.2 : TikTok (14/12)
+**Lampe réveil** (recherche « réveil simulateur d'aube »)
+- **Ecozy** est vendu sur **TikTok Shop à 36,99 €**, livraison gratuite, avec des vidéos d'affiliés (« commission payée »). **Seulement 36 ventes affichées.**
+- Les vidéos de vente font peu de réactions (34, 72 et 97 likes). La vidéo la plus populaire, « cozy amazon haul » (camille), fait **4,6 K likes**, avec une ambiance douce et chaleureuse, pas un argumentaire de vente.
+- Commentaires positifs : « so beautiful », « so calming ». **Objection n°1 : « ça ne me réveille pas »** (« Doesn't work for me », 23 likes ; « Davon werde ich nicht wach », 29 likes).
+- Il existe aussi des versions Amazon et Cdiscount (le réveil Groot de Lexibook).
+- **Conclusion :** l'intérêt est réel, mais surtout « esthétique ». ⚠️ **Le prix de référence est bas (36,99 €)** alors qu'on visait 49,90 €. Il faut une offre différente (pack, son et lumière, garantie « réveil ou remboursé ») et rassurer sur l'objection « ça ne réveille pas ».
