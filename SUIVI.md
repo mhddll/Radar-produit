@@ -154,3 +154,11 @@ Piste pour le produit n°2 : le masque de nuit en soie.
 - **Un autre modèle** : **49,99 €**, 5,0/5 sur 82 avis (99 % de 5 ★, ⚠️ c'est suspect, les avis sont peut-être obtenus en échange d'un cadeau), **plus de 300 achats par mois**, livré avant Noël.
 - Point technique : la lampe doit être **branchée sur secteur** (les piles servent seulement à garder l'heure).
 - **Conclusion :** il y a une vraie demande sur Amazon (plus de 300 ventes par mois), mais Amazon vend **40 à 50 € avec une livraison rapide et sa réputation**. Difficile de faire mieux en dropshipping.
+
+### J1, étape 1.4 : boutiques concurrentes (reprise à 19 h 10)
+**Kocodo (kocodo.fr), ceinture** : une marque très soignée (couleurs chaudes, photo « cocooning », logo sur la boîte).
+- Ce qui donne confiance : **« Satisfaite ou remboursée 100 jours »**, **livraison suivie offerte**, **4,8/5 sur 452 avis vérifiés**, offre de Noël **« la 2e ceinture à -50 % »**, et un « Comment ça marche » en 3 étapes (recharger, attacher, régler).
+- Positionnement : « Un vrai soulagement des règles et de l'endo », l'alternative aux antidouleurs, au TENS et à la bouillotte « qui refroidit toutes les 30 minutes ». Le tutoiement crée de la proximité.
+- ⚠️ Batterie : la promesse reste floue (« une charge tient plusieurs séances »). C'est justement le défaut n°1 dans les avis Amazon. **C'est là qu'on peut faire mieux, avec une autonomie claire et chiffrée.**
+- ⚠️ Mentionner l'« endo » (endométriose), c'est une **allégation médicale** : on ne la reprendra pas.
+- Prix et délai de livraison : à relever.
