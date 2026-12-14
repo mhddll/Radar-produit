@@ -13,7 +13,7 @@ Si on est en avance, les jours restants servent au rattrapage et à préparer le
 
 | Jour | Date | À faire (3 h + report) | Fait | Reste | Étapes terminées |
 |---|---|---|---|---|---|
-| J1 | 14/12/2026 | 3 h 00 | ≈ 1 h 00 (16 h 40 → 17 h 40) | ≈ 2 h 00 | 1.1, 1.2, 1.3 |
+| J1 | 14/12/2026 | 3 h 00 | ≈ 1 h 05 (16 h 40 → 17 h 40, puis 19 h 10 → …) | ≈ 1 h 55 | 1.1, 1.2, 1.3, 1.4 |
 
 ---
 
@@ -24,7 +24,7 @@ Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, mas
 - [x] 1.1 Dans la Bibliothèque publicitaire Meta (facebook.com/ads/library, pays : France), chercher chaque produit. Noter le nombre de pubs actives et depuis combien de temps elles tournent. Une pub active depuis plus de 30 jours est un bon signe. **(45 min)**
 - [x] 1.2 Sur TikTok (recherche et Creative Center), trouver 3 vidéos par produit et noter leurs vues et leurs commentaires. **(45 min)**
 - [x] 1.3 Lire les avis clients sur AliExpress et Amazon : noter les 3 plaintes et les 3 compliments qui reviennent le plus pour chaque produit. **(45 min)**
-- [ ] 1.4 Trouver 2 boutiques concurrentes par produit et noter leur prix, leurs offres et leur délai de livraison annoncé. **(30 min)**
+- [x] 1.4 Trouver 2 boutiques concurrentes par produit et noter leur prix, leurs offres et leur délai de livraison annoncé. **(30 min)**
 - [ ] 1.5 Mettre à jour les notes dans Radar Produits et classer les produits n°1, n°2 et n°3. **(15 min)**
 
 **À m'envoyer :** pour chaque produit, le nombre de pubs actives, 1 vidéo marquante, la plainte principale, le prix des concurrents et votre classement final.
@@ -162,3 +162,9 @@ Piste pour le produit n°2 : le masque de nuit en soie.
 - ⚠️ Batterie : la promesse reste floue (« une charge tient plusieurs séances »). C'est justement le défaut n°1 dans les avis Amazon. **C'est là qu'on peut faire mieux, avec une autonomie claire et chiffrée.**
 - ⚠️ Mentionner l'« endo » (endométriose), c'est une **allégation médicale** : on ne la reprendra pas.
 - Prix et délai de livraison : à relever.
+
+**Anodyne (anodyne.fr), masseur cou** : une **marque établie** sur le thème du dos et de la posture (t-shirt correcteur, masseur…).
+- Ce qui donne confiance : **« 300 000+ clients satisfaits »**, **livraison gratuite dès 59 €**, **garantie de satisfaction de 30 jours**, un bouton de discussion (service client), et des photos avant/après.
+- **Remises par quantité :** -15 % pour 1 article, **-36 % pour 2**, **-46 % pour 3 ou plus** (code NOEL2026). Elles font augmenter le montant de chaque commande.
+- Angle cadeau : « Offrez un dos bien droit ».
+- 💡 **Leur stratégie : une boutique sur une thématique** (le dos), avec plusieurs produits liés. Pour nous, ça pourrait donner **une boutique « chaleur et détente »** : ceinture, masseur cou et masque de nuit, chaque produit faisant vendre les autres.
