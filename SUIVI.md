@@ -116,3 +116,9 @@ Piste pour le produit n°2 : le masque de nuit en soie.
 - Commentaires positifs : « so beautiful », « so calming ». **Objection n°1 : « ça ne me réveille pas »** (« Doesn't work for me », 23 likes ; « Davon werde ich nicht wach », 29 likes).
 - Il existe aussi des versions Amazon et Cdiscount (le réveil Groot de Lexibook).
 - **Conclusion :** l'intérêt est réel, mais surtout « esthétique ». ⚠️ **Le prix de référence est bas (36,99 €)** alors qu'on visait 49,90 €. Il faut une offre différente (pack, son et lumière, garantie « réveil ou remboursé ») et rassurer sur l'objection « ça ne réveille pas ».
+
+**Ceinture chauffante** (recherche « ceinture chauffante règles »)
+- **Forte demande :** une offre TikTok Shop affiche **896 ventes**, une note de **4,4 ★** et une expédition depuis l'Allemagne. Beaucoup de créateurs en parlent : YIMU (371 likes, 162 enregistrements), Mini Galères (2,9 K likes), Sissa (111 likes), ainsi qu'une nouvelle marque, « OURS / Warmora ».
+- ⚠️ **Guerre des prix :** la ceinture est vendue **14,25 €** (au lieu de 15 €), et une vidéo annonce « la ceinture vient de passer de 15 à 11 € ». Une autre offre est à 26,59 €. Sur Meta, en revanche, Decathlon et Kocodo vendent autour de 40 €.
+- Accroches qui marchent : **« POV : jour 1 de tes règles et t'as un oral à 9 h »**, « Les douleurs de 🩸 horrible ».
+- **Conclusion :** c'est le produit le plus demandé, mais il est devenu courant et bon marché sur TikTok. Le prix de 39,90 € n'est tenable que sur Meta, avec une marque et une offre fortes, ou en baissant le prix (24,90 à 29,90 €) si le fournisseur est assez bon marché (à vérifier au J2).
