@@ -13,7 +13,7 @@ Si on est en avance, les jours restants servent au rattrapage et à préparer le
 
 | Jour | Date | À faire (3 h + report) | Fait | Reste | Étapes terminées |
 |---|---|---|---|---|---|
-| J1 | 14/12/2026 | 3 h 00 | ≈ 50 min (16 h 40 → 17 h 30) | ≈ 2 h 10 | 1.1, 1.2 |
+| J1 | 14/12/2026 | 3 h 00 | ≈ 1 h 00 (16 h 40 → 17 h 40) | ≈ 2 h 00 | 1.1, 1.2, 1.3 |
 
 ---
 
@@ -23,7 +23,7 @@ Si on est en avance, les jours restants servent au rattrapage et à préparer le
 Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, masseur électrique pour le cou.
 - [x] 1.1 Dans la Bibliothèque publicitaire Meta (facebook.com/ads/library, pays : France), chercher chaque produit. Noter le nombre de pubs actives et depuis combien de temps elles tournent. Une pub active depuis plus de 30 jours est un bon signe. **(45 min)**
 - [x] 1.2 Sur TikTok (recherche et Creative Center), trouver 3 vidéos par produit et noter leurs vues et leurs commentaires. **(45 min)**
-- [ ] 1.3 Lire les avis clients sur AliExpress et Amazon : noter les 3 plaintes et les 3 compliments qui reviennent le plus pour chaque produit. **(45 min)**
+- [x] 1.3 Lire les avis clients sur AliExpress et Amazon : noter les 3 plaintes et les 3 compliments qui reviennent le plus pour chaque produit. **(45 min)**
 - [ ] 1.4 Trouver 2 boutiques concurrentes par produit et noter leur prix, leurs offres et leur délai de livraison annoncé. **(30 min)**
 - [ ] 1.5 Mettre à jour les notes dans Radar Produits et classer les produits n°1, n°2 et n°3. **(15 min)**
 
@@ -148,3 +148,9 @@ Piste pour le produit n°2 : le masque de nuit en soie.
 - ✅ Ce que les clientes aiment : « les vibrations et les 3 modes de chauffe soulagent vraiment pendant les cycles douloureux », « très doux et confortable », « silencieuse », et **« je l'ai offert, la personne est contente »** (l'angle cadeau est confirmé).
 - ❌ **Plainte n°1, qui revient presque partout : la batterie se vide trop vite** (« se décharge au bout de 2 h »). Le confort est aussi jugé « perfectible ».
 - 👉 Pour nous : **choisir le modèle qui a la meilleure batterie** (vérifier les mAh chez le fournisseur au J2) et **mettre en avant son autonomie** ; insister sur l'angle cadeau.
+
+**Lampe réveil (Amazon.fr)**
+- **Uwithm** : **39,89 €** (prix conseillé 49,99 €), 4,0/5 sur 8 avis, **plus de 50 achats par mois**. Avis mitigés : 16 % de 2 ★, « les sonneries ne me plaisent pas ».
+- **Un autre modèle** : **49,99 €**, 5,0/5 sur 82 avis (99 % de 5 ★, ⚠️ c'est suspect, les avis sont peut-être obtenus en échange d'un cadeau), **plus de 300 achats par mois**, livré avant Noël.
+- Point technique : la lampe doit être **branchée sur secteur** (les piles servent seulement à garder l'heure).
+- **Conclusion :** il y a une vraie demande sur Amazon (plus de 300 ventes par mois), mais Amazon vend **40 à 50 € avec une livraison rapide et sa réputation**. Difficile de faire mieux en dropshipping.
