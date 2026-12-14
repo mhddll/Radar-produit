@@ -143,3 +143,8 @@ Piste pour le produit n°2 : le masque de nuit en soie.
 - ✅ Ce que les clients aiment : l'efficacité (29 mentions), la qualité (24), le prix (12), la chaleur (11), la facilité d'utilisation et le confort. Exemple : « Trop bien, tous les soirs 15 min depuis l'achat ».
 - ❌ Plaintes : **durabilité** (« le produit est tombé en panne », « je veux appliquer mes garanties »), **vendeur qui ne répond pas** aux réclamations (avis allemand), **matière et boîte bas de gamme** et inconfort (avis espagnol, acheté comme cadeau), **vidéos générées par IA trompeuses sur la taille**, et un massage limité à la zone du cou.
 - 👉 Pour nos pubs et notre boutique : **une garantie d'au moins 1 an et un service client réactif**, **un bel emballage cadeau**, **de vraies vidéos** (pas d'IA, taille réelle visible), et une promesse honnête : cou et épaules.
+
+**Ceinture chauffante (Amazon.fr)** : avis à 3 ★ (4 avis) et à 4 ★ (23 avis). La note globale et le prix restent à relever.
+- ✅ Ce que les clientes aiment : « les vibrations et les 3 modes de chauffe soulagent vraiment pendant les cycles douloureux », « très doux et confortable », « silencieuse », et **« je l'ai offert, la personne est contente »** (l'angle cadeau est confirmé).
+- ❌ **Plainte n°1, qui revient presque partout : la batterie se vide trop vite** (« se décharge au bout de 2 h »). Le confort est aussi jugé « perfectible ».
+- 👉 Pour nous : **choisir le modèle qui a la meilleure batterie** (vérifier les mAh chez le fournisseur au J2) et **mettre en avant son autonomie** ; insister sur l'angle cadeau.
