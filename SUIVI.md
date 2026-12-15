@@ -14,7 +14,7 @@ Si on est en avance, les jours restants servent au rattrapage et à préparer le
 | Jour | Date | À faire (3 h + report) | Fait | Reste | Étapes terminées |
 |---|---|---|---|---|---|
 | J1 | 14/12/2026 | 3 h 00 | ≈ 1 h 40 (16 h 40 → 17 h 40, 21 h 40 → 22 h 00, 23 h 30 → 23 h 45) | 1 h 20 → reporté au J2 | J1 terminé (1.1 à 1.5) ; 2.1 fait ; 2.2 bien avancé (masseur en U : coût réel vers la France) |
-| J2 | 15/12/2026 | **4 h 20** (3 h + 1 h 20 reportées) | 0 | 4 h 20 | Programme : fin de 2.2, 2.3, 2.4, 2.5, puis 3.1, 3.2, 3.4 |
+| J2 | 15/12/2026 | **4 h 20** (3 h + 1 h 20 reportées) | ≈ 45 min (soir : nouvelle piste trophées 3D, négociation à 20 €, ajout dans Radar Produits) | 3 h 35 → reporté au J3 | Trophée ajouté (score 66 à 50 €, 77 à 59,90 €) ; 2.2 à 2.5 restent à faire |
 
 ---
 
