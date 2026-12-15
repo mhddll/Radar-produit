@@ -203,3 +203,4 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 - Finition : **peinture dorée** ✅. Prix de vente visé : **50 €**. **L'ami demande 35 € par trophée** ❌
   - Calcul à 50 € : coût total = 35 + 5 (livraison) + 1,50 (emballage) + 1,75 (frais de paiement) = **43,25 €**. **Il ne reste que 6,75 €** pour la pub et le bénéfice, donc ce n'est pas rentable avec de la pub.
   - Pistes : 1) négocier vers 12 à 15 € par pièce (la matière ne coûte que quelques euros) ; 2) partager le bénéfice au lieu d'un prix fixe ; 3) vendre sans pub, directement aux clubs, tournois et entreprises.
+  - 🎯 **Objectif de négociation : 20 € par trophée.** Vendu à 50 €, il reste **21,75 €** pour la pub et le bénéfice 🟡 ; vendu à 59,90 € avec nom gravé, il reste **31,35 €** ✅. Ne pas accepter plus de 25 €.
