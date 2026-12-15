@@ -198,4 +198,5 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 - Un ami de l'utilisateur est designer 3D et a plusieurs imprimantes. Il sait faire des « coupes du monde ».
 - ⚠️ **Copier le trophée officiel de la Coupe du Monde (FIFA) est risqué** : son design et son nom sont protégés, et Meta et Shopify bloquent ce genre de copie. On s'oriente plutôt vers des **trophées de foot ORIGINAUX et personnalisés** (tournois amateurs, anniversaires, entreprises, foot à 5).
 - ➕ Gros avantages : fabriqué en France, livraison rapide et pas chère, produit personnalisable, et aucun concurrent identique.
-- **À demander à l'ami :** des photos, la taille, la matière, le temps d'impression, le coût de revient, le nombre de pièces par semaine et la finition (peinture dorée ?).
+- ✅ **Capacité : 10 trophées par jour** (≈ 70 par semaine, ≈ 300 par mois), largement assez pour la phase de test.
+- **Encore à demander à l'ami :** des photos, la taille, la matière, le temps d'impression, le coût de revient et la finition (peinture dorée ?).
