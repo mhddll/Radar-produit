@@ -210,3 +210,7 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
     - À **59,90 €** : score **77/100 « Excellent »**, marge nette 17,86 € (29,8 %), budget pub max 32,86 €, ROAS d'équilibre 1,82. L'outil conseille 62,90 €.
     - 👉 **Recommandation : vendre à 59,90 € avec le nom gravé.**
   - ℹ️ Précision du 15/12 au soir : c'est un client du salon, la discussion vient de commencer. **Le prix de 20 € est une proposition, pas encore un accord.** Un message de présentation a été rédigé pour lui ; un rendez-vous est prévu aussi pour le projet de tendeuse de l'utilisateur.
+
+### 🔔 À RAPPELER À L'UTILISATEUR DEMAIN MATIN (16/12), en premier dans le message du jour
+- Mohamed a (ou va) envoyer son message au client du salon (trophées 3D). Lui demander : **a-t-il répondu ?** Quelles tailles, quel volume, quel prix par pièce ? Rappeler : ne pas accepter plus de 25 €, viser 20 €, et demander un échantillon avec packaging.
+- Rappeler aussi de continuer avec le plan prévu (reste 3 h 35 + 3 h = 6 h 35 de report, à répartir).
