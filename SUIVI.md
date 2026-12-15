@@ -195,7 +195,7 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
   - Tous les modes d'envoi depuis la Chine vers la France ont été comparés (23 h 41). **Le moins cher est CJPacket Sensitive à 34,12 $, en 7 à 12 jours.** Les autres sont plus chers : YunExpress 36,58 $, Liquid Line 36,72 $, Fast Line 40,76 $, Pure Electricity 44,60 $, Postal 46,25 $, Qfulfillment 47,25 $, PostNL 47,68 $, Oversize 53,33 $, Sensitive Pro 57,60 $. 👉 **Aucun envoi depuis la Chine n'est rentable.** Il reste à voir s'il existe un entrepôt en Europe.
 
 ### 💡 Nouvelle piste (15/12, soir) : des trophées imprimés en 3D avec un ami designer
-- Un ami de l'utilisateur est designer 3D et a plusieurs imprimantes. Il sait faire des « coupes du monde ».
+- Un **client du salon** de l'utilisateur (pas un ami proche, relation récente) est designer 3D et a plusieurs imprimantes. Il sait faire des « coupes du monde ».
 - ⚠️ **Copier le trophée officiel de la Coupe du Monde (FIFA) est risqué** : son design et son nom sont protégés, et Meta et Shopify bloquent ce genre de copie. On s'oriente plutôt vers des **trophées de foot ORIGINAUX et personnalisés** (tournois amateurs, anniversaires, entreprises, foot à 5).
 - ➕ Gros avantages : fabriqué en France, livraison rapide et pas chère, produit personnalisable, et aucun concurrent identique.
 - ✅ **Capacité : 10 trophées par jour** (≈ 70 par semaine, ≈ 300 par mois), largement assez pour la phase de test.
@@ -209,3 +209,4 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
     - À **50 €** : score **66/100 « Prometteur »**, marge nette 8,25 € (16,5 %), budget pub max 23,25 €, ROAS d'équilibre 2,15.
     - À **59,90 €** : score **77/100 « Excellent »**, marge nette 17,86 € (29,8 %), budget pub max 32,86 €, ROAS d'équilibre 1,82. L'outil conseille 62,90 €.
     - 👉 **Recommandation : vendre à 59,90 € avec le nom gravé.**
+  - ℹ️ Précision du 15/12 au soir : c'est un client du salon, la discussion vient de commencer. **Le prix de 20 € est une proposition, pas encore un accord.** Un message de présentation a été rédigé pour lui ; un rendez-vous est prévu aussi pour le projet de tendeuse de l'utilisateur.
