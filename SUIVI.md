@@ -193,3 +193,9 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
   - ❌ **Avec ce mode d'envoi, ce n'est pas rentable** pour une vente à 34,90 €. Colis lourd et électrique, d'où le mode « Sensitive ».
   - **À faire au J2 :** regarder les autres modes d'envoi, le poids, un entrepôt en Europe (FR/DE) ; comparer avec le coussin à 8,97 $ et AliExpress ; sinon passer à la ceinture (n°2), qui est plus légère.
   - Tous les modes d'envoi depuis la Chine vers la France ont été comparés (23 h 41). **Le moins cher est CJPacket Sensitive à 34,12 $, en 7 à 12 jours.** Les autres sont plus chers : YunExpress 36,58 $, Liquid Line 36,72 $, Fast Line 40,76 $, Pure Electricity 44,60 $, Postal 46,25 $, Qfulfillment 47,25 $, PostNL 47,68 $, Oversize 53,33 $, Sensitive Pro 57,60 $. 👉 **Aucun envoi depuis la Chine n'est rentable.** Il reste à voir s'il existe un entrepôt en Europe.
+
+### 💡 Nouvelle piste (15/12, soir) : des trophées imprimés en 3D avec un ami designer
+- Un ami de l'utilisateur est designer 3D et a plusieurs imprimantes. Il sait faire des « coupes du monde ».
+- ⚠️ **Copier le trophée officiel de la Coupe du Monde (FIFA) est risqué** : son design et son nom sont protégés, et Meta et Shopify bloquent ce genre de copie. On s'oriente plutôt vers des **trophées de foot ORIGINAUX et personnalisés** (tournois amateurs, anniversaires, entreprises, foot à 5).
+- ➕ Gros avantages : fabriqué en France, livraison rapide et pas chère, produit personnalisable, et aucun concurrent identique.
+- **À demander à l'ami :** des photos, la taille, la matière, le temps d'impression, le coût de revient, le nombre de pièces par semaine et la finition (peinture dorée ?).
