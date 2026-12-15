@@ -205,3 +205,7 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
   - Pistes : 1) négocier vers 12 à 15 € par pièce (la matière ne coûte que quelques euros) ; 2) partager le bénéfice au lieu d'un prix fixe ; 3) vendre sans pub, directement aux clubs, tournois et entreprises.
   - 🎯 **Objectif de négociation : 20 € par trophée.** Vendu à 50 €, il reste **21,75 €** pour la pub et le bénéfice 🟡 ; vendu à 59,90 € avec nom gravé, il reste **31,35 €** ✅. Ne pas accepter plus de 25 €.
   - ✅ **L'ami accepte 20 €** (à confirmer : packaging compris ?) et **peut aussi fabriquer le packaging**. Si le packaging est compris : il reste **23,25 €** à 50 € et **32,85 €** à 59,90 €.
+  - 📊 **Ajouté dans Radar Produits** (fournisseur 20 €, livraison 5 €, pub 15 €, notes W4 P3 D4 C4 L4).
+    - À **50 €** : score **66/100 « Prometteur »**, marge nette 8,25 € (16,5 %), budget pub max 23,25 €, ROAS d'équilibre 2,15.
+    - À **59,90 €** : score **77/100 « Excellent »**, marge nette 17,86 € (29,8 %), budget pub max 32,86 €, ROAS d'équilibre 1,82. L'outil conseille 62,90 €.
+    - 👉 **Recommandation : vendre à 59,90 € avec le nom gravé.**
