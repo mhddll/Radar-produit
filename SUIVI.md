@@ -200,3 +200,6 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 - ➕ Gros avantages : fabriqué en France, livraison rapide et pas chère, produit personnalisable, et aucun concurrent identique.
 - ✅ **Capacité : 10 trophées par jour** (≈ 70 par semaine, ≈ 300 par mois), largement assez pour la phase de test.
 - **Encore à demander à l'ami :** des photos, la taille, la matière, le temps d'impression, le coût de revient et la finition (peinture dorée ?).
+- Finition : **peinture dorée** ✅. Prix de vente visé : **50 €**. **L'ami demande 35 € par trophée** ❌
+  - Calcul à 50 € : coût total = 35 + 5 (livraison) + 1,50 (emballage) + 1,75 (frais de paiement) = **43,25 €**. **Il ne reste que 6,75 €** pour la pub et le bénéfice, donc ce n'est pas rentable avec de la pub.
+  - Pistes : 1) négocier vers 12 à 15 € par pièce (la matière ne coûte que quelques euros) ; 2) partager le bénéfice au lieu d'un prix fixe ; 3) vendre sans pub, directement aux clubs, tournois et entreprises.
