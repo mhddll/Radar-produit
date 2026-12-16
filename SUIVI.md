@@ -234,3 +234,11 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
   - **Répliques de la Coupe du Monde** (Amazon « Generisch » **39,88 € livraison gratuite**, imprimée en 3D, « WORLD CUP » sur la base ; KEERSONG 39,99 € ; Etsy 27,20 € + 11 € de port). Elles ne sont **pas personnalisables**. ⚠️ Qu'elles soient sur Amazon et Etsy ne prouve pas que c'est légal : leur présence peut être retirée à tout moment, et un vendeur de marketplace n'a pas le même risque qu'une boutique avec des pubs.
   - ⚠️ **La Coupe du Monde 2026 est terminée (été 2026)** : l'effet tendance est retombé. Cibles à privilégier : cadeaux, clubs, tournois, anniversaires.
   - 📊 **Prix de vente à revoir** (coût 20 € + livraison 5 €, avant pub) : à 39,90 € il reste ≈ 13,44 € ; à 49,90 € ≈ 23,15 € ; à 59,90 € ≈ 32,86 €. Avec 15 € de pub, **39,90 € ne tient pas** si le trophée est payé 20 €. Il faut soit un prix de vente plus haut (grand modèle, nom gravé, boîte cadeau), soit un coût de fabrication plus bas (12 à 15 €).
+
+### ⚖️ J3, étape 3.1 : micro-entreprise (démarrée le 16/12 en fin d'après-midi)
+- Site officiel et gratuit : **formalites.entreprises.gouv.fr** (guichet unique). Ne jamais payer un site « qui fait les formalités ».
+- À préparer : pièce d'identité, numéro de sécurité sociale, adresse, lieu et date de naissance, prénoms des parents, adresse e-mail.
+- Activité à déclarer : **vente en ligne de marchandises** (achat-revente), nom large type « vente en ligne de produits divers et cadeaux personnalisés » pour pouvoir changer de produit sans refaire les démarches.
+- Si l'utilisateur est salarié : vérifier son contrat (clause d'exclusivité).
+- Après l'inscription : SIRET reçu par courrier/e-mail ; créer le compte **autoentrepreneur.urssaf.fr** ; déclarer le chiffre d'affaires (même 0 €) à chaque échéance.
+- ⚠️ Ne jamais envoyer en discussion un mot de passe, un numéro de sécurité sociale ni une photo de pièce d'identité.
