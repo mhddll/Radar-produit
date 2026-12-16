@@ -42,7 +42,7 @@ Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, mas
 - [ ] 3.1 Créer la micro-entreprise sur formalites.entreprises.gouv.fr (gratuit). **(1 h 30)**
 - [ ] 3.2 Ouvrir un compte bancaire séparé pour l'activité (il existe des offres gratuites). **(30 min)**
 - [ ] 3.3 Préparer la liste des pages légales : mentions légales, CGV, droit de rétractation de 14 jours, politique de confidentialité. **(45 min)**
-- [ ] 3.4 Établir la liste des mots interdits : aucune promesse de santé (« soigne », « guérit »). **(15 min)**
+- [x] 3.4 Établir la liste des mots interdits : aucune promesse de santé (« soigne », « guérit »). **(15 min)**
 
 ### J4 : la marque, et le calculateur de budget pub (3 h)
 - [ ] 4.1 Trouver 10 idées de nom de marque, puis vérifier que le nom de domaine, le compte Instagram et le compte TikTok sont libres, et que la marque n'est pas déposée (base gratuite de l'INPI). **(1 h 30)**
@@ -267,3 +267,12 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 - ⚠️ Le site a détecté un **doublon** : un ancien numéro SIREN existe au nom de l'utilisateur (ancienne inscription VDI, jamais utilisée, 0 € gagné). **À régler : vérifier si cette entreprise est encore active ; la réutiliser ou la fermer plutôt que d'en créer une 2e.** Ne pas partager le numéro en discussion.
 - 🏠 **Adresse de l'entreprise** : si fixée au domicile, elle est **publique** (RNE). L'utilisateur souhaite la cacher mais ne veut pas payer. Seule option gratuite = domicile (ou adresse d'un proche avec accord, publique aussi). Domiciliation payante ≈ **10 à 20 € HT/mois** (prix à vérifier, engagement possible).
 - Décision : **ne rien valider tant que l'adresse n'est pas tranchée.** Reprendre le brouillon plus tard (avant le 2 janvier). Parler à son père avant de valider.
+
+### 🚫 3.4 Mots et pratiques interdits dans les pubs et la boutique (fait le 16/12)
+- **Santé / corps** : jamais « soigne », « guérit », « traite », « anti-douleur », « perte de poids », avant/après, ni de promesse médicale.
+- **Résultats garantis** : pas de « garanti », « 100 % efficace », « résultat immédiat », ni de gains d'argent promis.
+- **Marques et droits protégés** : pas de FIFA, « Coupe du Monde », « World Cup », ni de noms de clubs, joueurs ou marques sans autorisation. Les logos des salons uniquement avec leur accord.
+- **Fausse urgence / faux avis** : pas de faux compte à rebours, de fausse rupture de stock ni de faux avis clients.
+- **Comparaisons** : pas de « n°1 », « meilleur du marché » sans preuve ; pas de dénigrement de concurrents.
+- **Ciblage personnel** : éviter « Vous avez mal au dos ? », « Vous êtes trop gros ? » (pas de phrases qui visent un défaut personnel).
+- **À dire plutôt** : « personnalisé », « fait en France », « idée cadeau », « fabriqué sur commande », « livraison suivie », avec le vrai délai.
