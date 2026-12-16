@@ -256,3 +256,6 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 - Hypothèse chiffrée (À CONFIRMER avec le designer) : coût 15 €, livraison 5 €, pub 15 €. À 49,90 € : ≈ 13,15 € de bénéfice net ; à 59,90 € : ≈ 22,86 €.
 - 🧪 **Test sans dépenser** : montrer la vidéo à 5 barbiers et demander « tu l'achèterais à quel prix ? ».
 - À demander au designer : prix par pièce, temps de fabrication, poids, puces NFC fournies et programmées (appli gratuite « NFC Tools »).
+- 🔧 **Puces NFC (16/12)** : acheter des puces **NTAG213, format rond 25 mm (autocollant ou « coin »), environ 1 mm d'épaisseur**. Prix indicatif d'après les recherches : **≈ 0,10 à 0,40 € la pièce** selon le lot. Commencer par un petit lot de test (20 à 30 puces, ≈ 5 à 10 €) sur AliExpress ou Amazon (Alibaba = grosses quantités minimales). 1 support = ~5 puces.
+- Méthode : l'utilisateur **programme les puces** (appli gratuite « NFC Tools »), **teste la lecture avant de les donner**, le designer **met l'impression en pause**, colle la puce dans un petit logement, puis reprend (garder quelques couches de plastique au-dessus, **tester la lecture après impression**). Filament simple (PLA), **pas de filament métallique ou carbone** au-dessus de la puce.
+- ⚠️ Une puce NFC ouvre un **lien** ; ce n'est pas un vrai paiement sans contact (on peut y mettre un lien de paiement type PayPal.me).
