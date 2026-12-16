@@ -242,3 +242,9 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 - Si l'utilisateur est salarié : vérifier son contrat (clause d'exclusivité).
 - Après l'inscription : SIRET reçu par courrier/e-mail ; créer le compte **autoentrepreneur.urssaf.fr** ; déclarer le chiffre d'affaires (même 0 €) à chaque échéance.
 - ⚠️ Ne jamais envoyer en discussion un mot de passe, un numéro de sécurité sociale ni une photo de pièce d'identité.
+
+### 🔄 Changement de programme (16/12, soir) : abandon de la réplique FIFA
+- Nouvelles conditions du designer : **30 € l'unité**, **2 pièces par jour** (et non 10), poids **700 g**, hauteur **30 cm et plus**.
+- Impact : livraison plus chère (colis ≈ 1 à 1,3 kg, estimé **7 €**). À 59,90 € il reste ≈ 20,86 € avant pub (≈ 5,86 € avec 15 € de pub) ; à 69,90 € ≈ 30,57 € avant pub. Capacité de 2 par jour ≈ 60 par mois : insuffisante pour un produit « qui perce ».
+- Conclusion provisoire : trophée = produit de niche (clubs, tournois, ventes directes), pas le candidat gagnant pour la pub.
+- 🆕 Nouvelle piste annoncée : un **produit NFC** plus léger (photo à envoyer). À analyser : prix fournisseur, livraison, cible, marge.
