@@ -215,3 +215,8 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 ### 🔔 À RAPPELER À L'UTILISATEUR DEMAIN MATIN (16/12), en premier dans le message du jour
 - Mohamed a (ou va) envoyer son message au client du salon (trophées 3D). Lui demander : **a-t-il répondu ?** Quelles tailles, quel volume, quel prix par pièce ? Rappeler : ne pas accepter plus de 25 €, viser 20 €, et demander un échantillon avec packaging.
 - Rappeler aussi de continuer avec le plan prévu (reste 3 h 35 + 3 h = 6 h 35 de report, à répartir).
+
+### 🎯 Objectif exprimé par l'utilisateur (16/12)
+- Vision : **plusieurs boutiques en ligne**, chacune avec son type de produit (ex. une boutique « trophées », une autre pour les produits trouvés en recherche, un autre produit en tête pour plus tard).
+- Objectif chiffré : **vendre au moins 10 produits d'ici janvier-février 2027** (à préciser : 10 ventes au total, ou 10 produits différents ?).
+- Conseil donné : d'abord **1 boutique + 1 produit** (trophée) pour apprendre ; dupliquer ensuite la méthode. Budget total 500 à 1 000 € à ne pas éparpiller.
