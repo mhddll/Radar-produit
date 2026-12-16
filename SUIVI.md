@@ -292,3 +292,15 @@ OmniRoute est installé dans l'environnement cloud, mais **non branché** (aucun
 **Si le moment vient :** l'installer sur son propre ordinateur (Node.js, `npm install -g omniroute`, `omniroute`, puis `http://localhost:20128`), créer des comptes gratuits chez les fournisseurs, coller les clés **uniquement dans le tableau de bord d'OmniRoute**, jamais dans le chat ni dans le code.
 
 **Règle d'information :** avant chaque usage de Playwright, Humanizer, Marketing Skills ou OmniRoute, je préviens l'utilisateur en une ligne avec la raison, puis je donne le résultat.
+
+---
+
+## 🌙 Point de fin de soirée J3 → J4 (17/12/2026, 00 h 05)
+
+- **Installé (16/12) :** Playwright, Humanizer, Marketing Skills (relancer Claude Code pour les charger). OmniRoute installé mais non branché (voir section dédiée).
+- **Nom de marque :** proposition **Kalmo** (secours : Orvia, Tamio, Velmo, Nuvo). **À faire par l'utilisateur :** domaine .fr/.com, Instagram, TikTok, INPI (data.inpi.fr). Résultats non reçus.
+- **Nouveau produit candidat :** valise de coiffeur à domicile (miroir à ampoules LED, pieds réglables), vue sur TikTok (965 likes, 173 enregistrements, 186 partages). Même public que le support NFC pour barbiers. Marché France : 70 à 265 €, livraison gratuite fréquente. **Seuil de rentabilité (hypothèses : pub 20 €, frais de paiement inclus) : coût livré ≤ ≈ 55 € à 99 € de vente, ≤ ≈ 37 € à 79,90 €.** Risque : poids et transport, marquage CE (ampoules). Fournisseur NON trouvé : les pages CJ affichent un contrôle anti-robot (non contourné).
+- **Environnement cloud :** « Radar-produit » créé (CJ et AliExpress autorisés). Le Playwright branché à Claude Code expire ; le Playwright installé dans l'environnement fonctionne, mais CJ bloque avec un contrôle humain.
+- **Piste suivante :** clé API CJ (Mon CJ → Authorization → API, sur la version ordinateur du site), à coller dans un formulaire sécurisé, jamais dans le chat. Sinon : 3 captures de fiches de valises dans l'application CJ (prix, livraison France, poids, délai).
+- **Toujours en attente :** micro-entreprise (SIREN et adresse), pages légales 3.3, réponse du designer sur le support NFC.
+- **Temps :** J3 terminé vers 3 h 05 + travail de la soirée (non compté précisément). Report au J4 à confirmer le matin.
