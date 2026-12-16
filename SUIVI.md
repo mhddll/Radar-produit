@@ -221,3 +221,9 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 - Objectif chiffré : **vendre au moins 10 produits d'ici janvier-février 2027** (à préciser : 10 ventes au total, ou 10 produits différents ?).
 - Conseil donné : d'abord **1 boutique + 1 produit** (trophée) pour apprendre ; dupliquer ensuite la méthode. Budget total 500 à 1 000 € à ne pas éparpiller.
 - 🎯 **Précision (16/12) : le vrai but est de trouver LE produit gagnant (« qui perce »), celui qui se vend en continu.** Méthode retenue : **tester plusieurs produits avec de petits budgets** (≈ 30 à 50 € de pub chacun), règle d'arrêt (≈ 2× le budget pub max sans vente = on coupe), et on garde celui qui rapporte. Les trophées sont le premier candidat, pas une certitude.
+
+### 🏆 Précisions sur le designer (16/12, déclarées par l'utilisateur)
+- Le designer a montré une **réplique très bien faite de la Coupe du Monde, dorée, avec du vert** (malachite de la base). Il propose de la vendre avec le nom personnalisé.
+- ⚠️ **Conseil donné : ne pas vendre la réplique de la Coupe du Monde** (forme protégée par la FIFA, risque de blocage Meta/TikTok/Shopify, plainte possible). Vendre un **modèle original** « trophée de champion ».
+- ✅ Réponses du designer : finition **dorée** OK ; **modèle original** de coupe OK ; **gravure ou impression du nom** OK ; **10 pièces par jour maximum**.
+- ❓ **Encore inconnus (à lui demander une seule fois) :** tailles disponibles, poids (pour la livraison), matériaux exacts, prix confirmé par pièce, délai de l'échantillon.
