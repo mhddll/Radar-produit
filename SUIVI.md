@@ -276,3 +276,19 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 - **Comparaisons** : pas de « n°1 », « meilleur du marché » sans preuve ; pas de dénigrement de concurrents.
 - **Ciblage personnel** : éviter « Vous avez mal au dos ? », « Vous êtes trop gros ? » (pas de phrases qui visent un défaut personnel).
 - **À dire plutôt** : « personnalisé », « fait en France », « idée cadeau », « fabriqué sur commande », « livraison suivie », avec le vrai délai.
+
+---
+
+## 🔀 OmniRoute : à rappeler à l'utilisateur au bon moment (16/12/2026)
+
+OmniRoute est installé dans l'environnement cloud, mais **non branché** (aucun compte d'IA connecté, aucune clé). Décision : on le laisse de côté pour l'instant (aucune économie à faire, modèles gratuits plus faibles, données envoyées à des tiers).
+
+**L'utilisateur m'a demandé de lui dire quand ce sera le moment de le brancher. Je dois donc le lui proposer dès qu'un de ces cas arrive :**
+- Il atteint souvent sa limite d'utilisation de Claude.
+- La boutique est en ligne et il veut un assistant IA (réponses clients, descriptions en masse).
+- Il lance une 2e ou 3e boutique et génère beaucoup de textes.
+- Une première vente a eu lieu et un poste de coût IA apparaît.
+
+**Si le moment vient :** l'installer sur son propre ordinateur (Node.js, `npm install -g omniroute`, `omniroute`, puis `http://localhost:20128`), créer des comptes gratuits chez les fournisseurs, coller les clés **uniquement dans le tableau de bord d'OmniRoute**, jamais dans le chat ni dans le code.
+
+**Règle d'information :** avant chaque usage de Playwright, Humanizer, Marketing Skills ou OmniRoute, je préviens l'utilisateur en une ligne avec la raison, puis je donne le résultat.
