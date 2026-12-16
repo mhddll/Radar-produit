@@ -220,3 +220,4 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 - Vision : **plusieurs boutiques en ligne**, chacune avec son type de produit (ex. une boutique « trophées », une autre pour les produits trouvés en recherche, un autre produit en tête pour plus tard).
 - Objectif chiffré : **vendre au moins 10 produits d'ici janvier-février 2027** (à préciser : 10 ventes au total, ou 10 produits différents ?).
 - Conseil donné : d'abord **1 boutique + 1 produit** (trophée) pour apprendre ; dupliquer ensuite la méthode. Budget total 500 à 1 000 € à ne pas éparpiller.
+- 🎯 **Précision (16/12) : le vrai but est de trouver LE produit gagnant (« qui perce »), celui qui se vend en continu.** Méthode retenue : **tester plusieurs produits avec de petits budgets** (≈ 30 à 50 € de pub chacun), règle d'arrêt (≈ 2× le budget pub max sans vente = on coupe), et on garde celui qui rapporte. Les trophées sont le premier candidat, pas une certitude.
