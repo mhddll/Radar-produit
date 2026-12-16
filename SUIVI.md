@@ -227,3 +227,5 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 - ⚠️ **Conseil donné : ne pas vendre la réplique de la Coupe du Monde** (forme protégée par la FIFA, risque de blocage Meta/TikTok/Shopify, plainte possible). Vendre un **modèle original** « trophée de champion ».
 - ✅ Réponses du designer : finition **dorée** OK ; **modèle original** de coupe OK ; **gravure ou impression du nom** OK ; **10 pièces par jour maximum**.
 - ❓ **Encore inconnus (à lui demander une seule fois) :** tailles disponibles, poids (pour la livraison), matériaux exacts, prix confirmé par pièce, délai de l'échantillon.
+- 🔎 **Concurrent 1 (16/12, 16 h 34)** : boutique de trophées personnalisés à Paris (37 modèles, gravure laser, impression couleur). Exemple : trophée bois + verre 20 × 5 × 17 cm, **à partir de 54 € HT (≈ 64,80 € TTC)**, livraison **48/72 h**, boîte cadeau blanche avec ruban. Cible : entreprises (pas le foot). ➡️ **Notre prix de 59,90 € est cohérent** ; leurs points forts : délai court et belle boîte cadeau.
+- (Coeur de Com : trophées en verre et bois pour entreprises, devis sur demande, fabrication et livraison sous 7 jours.)
