@@ -248,3 +248,11 @@ Idée de boutique : une **thématique « chaleur et détente »** avec plusieurs
 - Impact : livraison plus chère (colis ≈ 1 à 1,3 kg, estimé **7 €**). À 59,90 € il reste ≈ 20,86 € avant pub (≈ 5,86 € avec 15 € de pub) ; à 69,90 € ≈ 30,57 € avant pub. Capacité de 2 par jour ≈ 60 par mois : insuffisante pour un produit « qui perce ».
 - Conclusion provisoire : trophée = produit de niche (clubs, tournois, ventes directes), pas le candidat gagnant pour la pub.
 - 🆕 Nouvelle piste annoncée : un **produit NFC** plus léger (photo à envoyer). À analyser : prix fournisseur, livraison, cible, marge.
+
+### 💈 Piste NFC : le support NFC pour barbiers / coiffeurs (16/12, 17 h 40)
+- Photo reçue : vidéo Instagram du compte « tuidea3d_ » : un **présentoir imprimé en 3D** avec le logo d'un salon, 2 poteaux de barbier et **5 boutons NFC** (Instagram, TikTok, paiement, WhatsApp…). Le client pose son téléphone dessus et le lien s'ouvre. 646 likes, 277 partages.
+- ✅ Atouts : **personnalisable par salon**, léger, cible B2B que l'utilisateur connaît (il travaille dans un salon), le designer sait imprimer en 3D, peu de dépendance à la pub (vente directe, DM Instagram).
+- ⚠️ C'est l'idée d'un autre créateur : **s'inspirer, pas copier** (design et logos à faire soi-même ; utiliser le logo du client uniquement quand il commande).
+- Hypothèse chiffrée (À CONFIRMER avec le designer) : coût 15 €, livraison 5 €, pub 15 €. À 49,90 € : ≈ 13,15 € de bénéfice net ; à 59,90 € : ≈ 22,86 €.
+- 🧪 **Test sans dépenser** : montrer la vidéo à 5 barbiers et demander « tu l'achèterais à quel prix ? ».
+- À demander au designer : prix par pièce, temps de fabrication, poids, puces NFC fournies et programmées (appli gratuite « NFC Tools »).
