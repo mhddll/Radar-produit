@@ -16,7 +16,7 @@ Si on est en avance, les jours restants servent au rattrapage et à préparer le
 | J1 | 14/12/2026 | 3 h 00 | ≈ 1 h 40 (16 h 40 → 17 h 40, 21 h 40 → 22 h 00, 23 h 30 → 23 h 45) | 1 h 20 → reporté au J2 | J1 terminé (1.1 à 1.5) ; 2.1 fait ; 2.2 bien avancé (masseur en U : coût réel vers la France) |
 | J2 | 15/12/2026 | **4 h 20** (3 h + 1 h 20 reportées) | ≈ 45 min (soir : nouvelle piste trophées 3D, négociation à 20 €, ajout dans Radar Produits) | 3 h 35 → reporté au J3 | Trophée ajouté (score 66 à 50 €, 77 à 59,90 €) ; 2.2 à 2.5 restent à faire |
 | J3 | 16/12/2026 | **6 h 35** (3 h + 3 h 35 reportées) | ≈ 3 h 05 (16 h 17 → 19 h 41, estimation, pauses déduites) | ≈ 3 h 30 → reporté au J4 | 3.4 fait ; 3.1 au brouillon (écran 5/9 : activité « Vente à distance » ; doublon SIREN et adresse à régler avant validation) ; concurrents trophées ; piste NFC (e-mail envoyé au designer) |
-| J4 | 17/12/2026 | **6 h 30** (3 h + 3 h 30 reportées de J3) | en cours | à mettre à jour ce soir | Calculateur de budget pub développé et testé (12 tests OK) ; à tester par l'utilisateur (4.3). Travail de la nuit du 16 au 17 (nom Kalmo, piste valise, clé API CJ, message au designer) non encore compté : l'utilisateur doit déclarer sa durée. |
+| J4 | 17/12/2026 | **6 h 30** (3 h + 3 h 30 reportées de J3) | ≈ 2 h 15 (estimation d'après les captures, 12 h 47 → 15 h 04, à confirmer par l'utilisateur) | ≈ 4 h 15 → reporté au J5 (J5 = 3 h + 4 h 15 = 7 h 15) | 4.3 fait (calculateur testé) ; 4.1 : nom **Maleno** retenu (INPI à confirmer avant achat du domaine) ; rendez-vous designer fixé dimanche 20/12 à 15 h ; reste 4.2 logo, 2.2 à 2.5 fournisseurs, 3.3 pages légales, 3.1 micro-entreprise |
 
 ---
 
