@@ -314,3 +314,14 @@ OmniRoute est installé dans l'environnement cloud, mais **non branché** (aucun
 Bouton **« Budget pub »** sur chaque produit de Radar Produits. Hypothèses modifiables (mémorisées dans le navigateur) : budget du test (défaut 40 €), coût d'un clic (0,50 €), taux d'achat (1,5 %). Ce sont des hypothèses de départ, à remplacer par les vrais chiffres de Meta/TikTok.
 Résultats : pub max par vente sans perdre d'argent, ventes attendues, coût pub estimé par vente, taux d'achat minimum, résultat attendu du test, risque de 0 vente par simple malchance, règle d'arrêt (couper à 2 × la pub max par vente sans vente) et budget minimum pour un test fiable.
 Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,86 €, règle d'arrêt 75,72 €. Un test à 40 € a ≈ 30 % de risque de ne donner aucune vente par pur hasard : il est trop petit pour conclure.
+
+---
+
+## 📅 Rendez-vous designer Hassan : dimanche 20/12/2026, 15 h (support NFC pour barbiers)
+
+- Hassan a répondu : « tout à fait possible et réalisable ». Il veut se rencontrer et écrire un cahier des charges (photos, images, vidéos). L'utilisateur lui a proposé dimanche 14 h ou 15 h ; créneau retenu : **15 h**.
+- Fiche de rencontre à apporter (2 pages : concept, plan, mesures provisoires, 5 boutons, 10 questions, liste « à apporter »). Fichier PDF : `fiche-rencontre-designer.pdf` (non publié : le dépôt est public).
+- Points clés à obtenir : prix pour 1 et 10 pièces, temps par pièce, poids, personnalisation du logo, prototype (prix, délai), **propriété des fichiers 3D**, **paiement (acompte ou livraison)**.
+- Règles : ne rien payer, ne rien signer ce jour-là ; tout faire confirmer par écrit ; lieu public ou salon.
+- **Promesse à tenir :** préparer l'utilisateur mentalement dimanche **avant 15 h** (un rappel est programmé dimanche à 13 h), puis calculer la marge dans Radar Produits avec les chiffres rapportés.
+- Le projet « tondeuse pro » de l'utilisateur est suivi dans un autre dossier, avec un autre Claude : ne pas le mélanger avec celui-ci.
