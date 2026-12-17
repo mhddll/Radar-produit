@@ -46,7 +46,7 @@ Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, mas
 - [x] 3.4 Établir la liste des mots interdits : aucune promesse de santé (« soigne », « guérit »). **(15 min)**
 
 ### J4 : la marque, et le calculateur de budget pub (3 h)
-- [ ] 4.1 Trouver 10 idées de nom de marque, puis vérifier que le nom de domaine, le compte Instagram et le compte TikTok sont libres, et que la marque n'est pas déposée (base gratuite de l'INPI). **(1 h 30)**
+- [x] 4.1 (nom retenu : **Maleno**, INPI à confirmer) Trouver 10 idées de nom de marque, puis vérifier que le nom de domaine, le compte Instagram et le compte TikTok sont libres, et que la marque n'est pas déposée (base gratuite de l'INPI). **(1 h 30)**
 - [ ] 4.2 Créer le logo sur Canva (gratuit). **(1 h)**
 - [x] 4.3 Tester le calculateur de budget pub (bouton « Budget pub » sur chaque produit de Radar Produits, en ligne après la mise à jour). **(30 min)** *Développé et testé le 17/12 : 12 tests OK.*
 
@@ -330,3 +330,22 @@ Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,8
 - Ajout du support NFC dans Radar Produits : prix de vente 59,90 €, coût total 37,04 €, marge nette 22,86 € (38,2 %), score 73/100, classé n°1. Une première saisie avait mis 59,90 € dans « Autres frais » (au lieu du prix de vente) : corrigé.
 - Leçon à retenir : quand un chiffre semble absurde (ex. prix conseillé 141,90 €), vérifier d'abord la case où la valeur a été saisie.
 - Trophée à 50 € : pub max 23,25 €, test à 80 € « perdant » (coût pub estimé 33,33 € par vente) : rentable seulement avec un prix plus élevé ou un clic moins cher.
+
+
+---
+
+## 🏷️ Nom de marque (17/12/2026) : Maleno retenu
+
+| Nom testé | Verdict |
+|---|---|
+| Kalmo | Écarté : kalmo.fr = boutique active (paniers pour chiens) ; kalmo.com à 5 500 $ |
+| Orvia | Écarté : orvia.fr = groupe établi ; boutiques Orvia existantes |
+| Velmo | Écarté : sonne « vélo » |
+| Zevio | Écarté : zevio.io = logiciel e-commerce |
+| MDstudio | Écarté : mdstudio.fr pris (photographe), nombreux studios |
+| Casabarber | Écarté : salons Casa Barber / Casa Del Barber |
+| CasaM | Écarté : ateliercasam.fr = objets personnalisés (même secteur) |
+| **Maleno** | **Retenu** : maleno.fr libre (pas encore acheté), Instagram libre, TikTok libre, Google : seule « Maleno Énergies » (énergie, Bezannes, secteur sans rapport) |
+
+- **Reste à faire :** vérifier l'INPI (data.inpi.fr, classes 35, 20, 21, 14) ; acheter maleno.fr **seulement après validation du budget** (quelques euros par an, à confirmer chez le vendeur) ; réserver l'identifiant Instagram/TikTok une fois le SIRET obtenu.
+- **Règle apprise :** pour un nom court, tester dans l'ordre Google (guillemets) → .fr → Instagram/TikTok → INPI ; abandonner dès qu'un commerce actif du même secteur apparaît.
