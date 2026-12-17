@@ -359,3 +359,8 @@ Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,8
 - PDF 4 pages (non publié, dépôt public) : mentions légales, CGV avec formulaire de rétractation, politique de confidentialité (RGPD), livraison et retours. Champs jaunes à remplir après le SIRET.
 - **4 points à régler avant publication :** (1) ajouter « Maleno » comme nom commercial dans le dossier de micro-entreprise ; (2) adresse publique dans le RNE, à décider avec le père ; (3) **médiateur de la consommation** à choisir, adhésion souvent payante : chiffrer et faire valider avant engagement ; (4) produits personnalisés : pas de rétractation, à écrire aussi sur la fiche produit.
 - Ne pas mentionner la plateforme européenne de règlement en ligne des litiges (supprimée en 2025, à vérifier).
+
+## Maleno : recherche INPI « Marques » (17/12/2026, 23 h 23)
+- Marque européenne MALENO n° 011595261, déposée le 23/05/2013, titulaire société espagnole d'export de fruits, classes 31, 35, 39, statut « Marque enregistrée ». Renouvellement non vérifié (échéance 23/05/2023).
+- Conclusion : risque faible pour vendre des objets sous ce nom. Ne PAS déposer la marque à l'INPI pour l'instant (opposition possible en classe 35). Choix A (garder Maleno) recommandé, décision de l'utilisateur à confirmer.
+- À faire : vérifier le renouvellement sur EUIPO (gratuit), voir le prix réel de maleno.fr avant tout paiement.
