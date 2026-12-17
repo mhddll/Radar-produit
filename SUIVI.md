@@ -48,7 +48,7 @@ Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, mas
 ### J4 : la marque, et le calculateur de budget pub (3 h)
 - [ ] 4.1 Trouver 10 idées de nom de marque, puis vérifier que le nom de domaine, le compte Instagram et le compte TikTok sont libres, et que la marque n'est pas déposée (base gratuite de l'INPI). **(1 h 30)**
 - [ ] 4.2 Créer le logo sur Canva (gratuit). **(1 h)**
-- [ ] 4.3 Tester le calculateur de budget pub (bouton « Budget pub » sur chaque produit de Radar Produits, en ligne après la mise à jour). **(30 min)** *Développé et testé le 17/12 : 12 tests OK.*
+- [x] 4.3 Tester le calculateur de budget pub (bouton « Budget pub » sur chaque produit de Radar Produits, en ligne après la mise à jour). **(30 min)** *Développé et testé le 17/12 : 12 tests OK.*
 
 ### J5 : la boutique (3 h)
 - [ ] 5.1 Ouvrir l'essai gratuit Shopify et installer le thème Dawn (gratuit). **(45 min)**
@@ -325,3 +325,8 @@ Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,8
 - Règles : ne rien payer, ne rien signer ce jour-là ; tout faire confirmer par écrit ; lieu public ou salon.
 - **Promesse à tenir :** préparer l'utilisateur mentalement dimanche **avant 15 h** (un rappel est programmé dimanche à 13 h), puis calculer la marge dans Radar Produits avec les chiffres rapportés.
 - Le projet « tondeuse pro » de l'utilisateur est suivi dans un autre dossier, avec un autre Claude : ne pas le mélanger avec celui-ci.
+
+### 17/12 13 h 25 : calculateur testé par l'utilisateur (4.3 fait)
+- Ajout du support NFC dans Radar Produits : prix de vente 59,90 €, coût total 37,04 €, marge nette 22,86 € (38,2 %), score 73/100, classé n°1. Une première saisie avait mis 59,90 € dans « Autres frais » (au lieu du prix de vente) : corrigé.
+- Leçon à retenir : quand un chiffre semble absurde (ex. prix conseillé 141,90 €), vérifier d'abord la case où la valeur a été saisie.
+- Trophée à 50 € : pub max 23,25 €, test à 80 € « perdant » (coût pub estimé 33,33 € par vente) : rentable seulement avec un prix plus élevé ou un clic moins cher.
