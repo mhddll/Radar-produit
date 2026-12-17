@@ -42,7 +42,7 @@ Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, mas
 ### J3 : le cadre légal (3 h)
 - [ ] 3.1 Créer la micro-entreprise sur formalites.entreprises.gouv.fr (gratuit). **(1 h 30)**
 - [ ] 3.2 Ouvrir un compte bancaire séparé pour l'activité (il existe des offres gratuites). **(30 min)**
-- [ ] 3.3 Préparer la liste des pages légales : mentions légales, CGV, droit de rétractation de 14 jours, politique de confidentialité. **(45 min)**
+- [x] 3.3 (modèles PDF envoyés le 17/12, à relire et compléter après le SIRET) Préparer la liste des pages légales : mentions légales, CGV, droit de rétractation de 14 jours, politique de confidentialité. **(45 min)**
 - [x] 3.4 Établir la liste des mots interdits : aucune promesse de santé (« soigne », « guérit »). **(15 min)**
 
 ### J4 : la marque, et le calculateur de budget pub (3 h)
@@ -353,3 +353,9 @@ Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,8
 ### À faire AVANT d'acheter maleno.fr ou d'ouvrir la boutique (décidé le 17/12 : l'utilisateur reporte)
 - [ ] Recherche INPI « Maleno » sur data.inpi.fr (classes 35, 20, 21, 14) : aucune marque identique ou très proche.
 - [ ] Activité des entreprises MALENO (Cestas et Saint-Pair-sur-Mer) sur annuaire-entreprises.data.gouv.fr (champ « activité principale »). Ne jamais payer de Kbis : polesocietes.com est un service privé payant.
+
+
+### Pages légales : modèles prêts (17/12/2026)
+- PDF 4 pages (non publié, dépôt public) : mentions légales, CGV avec formulaire de rétractation, politique de confidentialité (RGPD), livraison et retours. Champs jaunes à remplir après le SIRET.
+- **4 points à régler avant publication :** (1) ajouter « Maleno » comme nom commercial dans le dossier de micro-entreprise ; (2) adresse publique dans le RNE, à décider avec le père ; (3) **médiateur de la consommation** à choisir, adhésion souvent payante : chiffrer et faire valider avant engagement ; (4) produits personnalisés : pas de rétractation, à écrire aussi sur la fiche produit.
+- Ne pas mentionner la plateforme européenne de règlement en ligne des litiges (supprimée en 2025, à vérifier).
