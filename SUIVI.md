@@ -351,8 +351,8 @@ Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,8
 - **Règle apprise :** pour un nom court, tester dans l'ordre Google (guillemets) → .fr → Instagram/TikTok → INPI ; abandonner dès qu'un commerce actif du même secteur apparaît.
 
 ### À faire AVANT d'acheter maleno.fr ou d'ouvrir la boutique (décidé le 17/12 : l'utilisateur reporte)
-- [ ] Recherche INPI « Maleno » sur data.inpi.fr (classes 35, 20, 21, 14) : aucune marque identique ou très proche.
-- [ ] Activité des entreprises MALENO (Cestas et Saint-Pair-sur-Mer) sur annuaire-entreprises.data.gouv.fr (champ « activité principale »). Ne jamais payer de Kbis : polesocietes.com est un service privé payant.
+- [ ] Recherche INPI **onglet « Marques »** (pas « Entreprises ») « Maleno » sur data.inpi.fr (classes 35, 20, 21, 14) : aucune marque identique ou très proche.
+- [x] (fait le 17/12 à 23 h 18 : base Entreprises de data.inpi.fr, 15 résultats « Maleno » ; les 10 vus sont holding, immobilier, enseignement sportif, peinture-vitrerie, électricité, rééducation, façade : aucune vente d'objets ; résultats 11 à 15 non vus) Activité des entreprises MALENO (Cestas et Saint-Pair-sur-Mer) sur annuaire-entreprises.data.gouv.fr (champ « activité principale »). Ne jamais payer de Kbis : polesocietes.com est un service privé payant.
 
 
 ### Pages légales : modèles prêts (17/12/2026)
