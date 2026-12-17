@@ -349,3 +349,7 @@ Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,8
 
 - **Reste à faire :** vérifier l'INPI (data.inpi.fr, classes 35, 20, 21, 14) ; acheter maleno.fr **seulement après validation du budget** (quelques euros par an, à confirmer chez le vendeur) ; réserver l'identifiant Instagram/TikTok une fois le SIRET obtenu.
 - **Règle apprise :** pour un nom court, tester dans l'ordre Google (guillemets) → .fr → Instagram/TikTok → INPI ; abandonner dès qu'un commerce actif du même secteur apparaît.
+
+### À faire AVANT d'acheter maleno.fr ou d'ouvrir la boutique (décidé le 17/12 : l'utilisateur reporte)
+- [ ] Recherche INPI « Maleno » sur data.inpi.fr (classes 35, 20, 21, 14) : aucune marque identique ou très proche.
+- [ ] Activité des entreprises MALENO (Cestas et Saint-Pair-sur-Mer) sur annuaire-entreprises.data.gouv.fr (champ « activité principale »). Ne jamais payer de Kbis : polesocietes.com est un service privé payant.
