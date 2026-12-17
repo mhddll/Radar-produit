@@ -217,6 +217,36 @@
     <div class="formulaire__corps" id="contenu-detail"></div>
   </dialog>
 
+  <!-- Calculateur de budget pub -->
+  <dialog id="fenetre-budget" class="fenetre" aria-labelledby="titre-budget">
+    <div class="fenetre__entete">
+      <h2 id="titre-budget">Budget pub</h2>
+      <button type="button" class="bouton-icone" data-fermer aria-label="Fermer">✕</button>
+    </div>
+    <div class="formulaire__corps">
+      <p class="aide" id="budget-produit"></p>
+      <div class="grille-champs">
+        <label class="champ">
+          <span>Budget du test (€)</span>
+          <input id="budget-test" type="number" min="0" step="1" inputmode="decimal" placeholder="40">
+        </label>
+        <label class="champ">
+          <span>Coût d’un clic (€)</span>
+          <input id="budget-cpc" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0,50">
+          <small class="aide">Hypothèse. Le vrai chiffre apparaît dans Meta après quelques jours.</small>
+        </label>
+        <label class="champ">
+          <span>Visiteurs qui achètent (%)</span>
+          <input id="budget-conversion" type="number" min="0" step="0.1" inputmode="decimal" placeholder="1,5">
+          <small class="aide">Hypothèse. Une boutique neuve fait souvent entre 1 et 2 %.</small>
+        </label>
+      </div>
+      <div id="budget-verdict" class="budget-verdict" role="status"></div>
+      <dl class="apercu__chiffres" id="budget-chiffres"></dl>
+      <p class="aide">Ces résultats dépendent de vos hypothèses : ce sont des estimations pour décider, pas des promesses. Remplacez-les par les vrais chiffres dès que la pub tourne.</p>
+    </div>
+  </dialog>
+
   <!-- Comparaison -->
   <dialog id="fenetre-comparaison" class="fenetre fenetre--large" aria-labelledby="titre-comparaison">
     <div class="fenetre__entete">

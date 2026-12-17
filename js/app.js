@@ -35,6 +35,13 @@
     btnRetirerPhoto: $('#btn-retirer-photo'),
     fenetreDetail: $('#fenetre-detail'),
     contenuDetail: $('#contenu-detail'),
+    fenetreBudget: $('#fenetre-budget'),
+    budgetProduit: $('#budget-produit'),
+    budgetTest: $('#budget-test'),
+    budgetCpc: $('#budget-cpc'),
+    budgetConversion: $('#budget-conversion'),
+    budgetVerdict: $('#budget-verdict'),
+    budgetChiffres: $('#budget-chiffres'),
     fenetreComparaison: $('#fenetre-comparaison'),
     contenuComparaison: $('#contenu-comparaison'),
     notification: $('#notification'),
@@ -157,6 +164,7 @@
           </label>
           <div class="carte__boutons">
             ${lien ? `<a class="bouton bouton--lien bouton--petit" href="${echapper(lien)}" target="_blank" rel="noopener noreferrer">Fournisseur ↗</a>` : ''}
+            <button class="bouton bouton--secondaire bouton--petit" type="button" data-action="budget">Budget pub</button>
             <button class="bouton bouton--secondaire bouton--petit" type="button" data-action="detail">Détails</button>
             <button class="bouton bouton--secondaire bouton--petit" type="button" data-action="modifier">Modifier</button>
             <button class="bouton-icone bouton-icone--danger" type="button" data-action="supprimer" aria-label="Supprimer ${echapper(p.nom)}">🗑</button>
@@ -195,6 +203,7 @@
     const action = bouton.dataset.action;
     if (action === 'modifier') ouvrirFormulaire(id);
     else if (action === 'detail') ouvrirDetail(id);
+    else if (action === 'budget') ouvrirBudget(id);
     else if (action === 'supprimer') supprimer(id);
   });
 
@@ -437,6 +446,65 @@
       </div>`;
     el.fenetreDetail.showModal();
   }
+
+  // ---------- Calculateur de budget pub ----------
+  let idBudget = null;
+
+  function lireBudget() {
+    return {
+      budgetTest: el.budgetTest.value,
+      cpc: el.budgetCpc.value,
+      tauxConversion: el.budgetConversion.value,
+    };
+  }
+
+  function majBudget() {
+    const p = produits.find((x) => x.id === idBudget);
+    if (!p) return;
+    const r = C.calculerBudgetTest(p, lireBudget());
+    el.budgetVerdict.className = 'budget-verdict budget-verdict--' + r.verdict.cle;
+    el.budgetVerdict.textContent = r.verdict.libelle;
+    if (!r.valide) {
+      el.budgetChiffres.innerHTML = r.margeAvantPub > 0 ? '' :
+        `<div><dt>Marge avant pub</dt><dd class="negatif">${euro(r.margeAvantPub)}</dd></div>`;
+      return;
+    }
+    const ligne = (libelle, valeur, classe) =>
+      `<div${classe ? ` class="${classe}"` : ''}><dt>${libelle}</dt><dd>${valeur}</dd></div>`;
+    el.budgetChiffres.innerHTML = [
+      ligne('Pub max par vente (sans perdre)', euro(r.margeAvantPub), 'fort accent'),
+      ligne('Clics achetés avec le budget', decimal(r.clics)),
+      ligne('Ventes attendues', decimal(r.ventesAttendues)),
+      ligne('Coût pub estimé par vente', euro(r.cpaEstime)),
+      ligne('Ventes à faire pour rentrer dans ses frais', decimal(r.ventesPourAmortir)),
+      ligne('Taux d’achat minimum pour ne pas perdre', decimal(r.tauxMinimum) + ' %'),
+      ligne('Résultat attendu du test', euro(r.resultatAttendu), 'fort ' + (r.resultatAttendu < 0 ? 'negatif' : 'positif')),
+      ligne('Risque de 0 vente par simple malchance', r.risqueZeroVente + ' %'),
+      ligne('Règle d’arrêt : couper à', euro(r.seuilArret) + ' sans vente', 'fort'),
+      ligne('Budget conseillé pour un test fiable', 'au moins ' + euro(r.budgetMinimumConseille)),
+    ].join('');
+  }
+
+  function ouvrirBudget(id) {
+    const p = produits.find((x) => x.id === id);
+    if (!p) return;
+    idBudget = id;
+    const t = p.testPub || {};
+    el.budgetTest.value = t.budgetTest !== undefined ? t.budgetTest : C.TEST_PUB_DEFAUT.budgetTest;
+    el.budgetCpc.value = t.cpc !== undefined ? t.cpc : C.TEST_PUB_DEFAUT.cpc;
+    el.budgetConversion.value = t.tauxConversion !== undefined ? t.tauxConversion : C.TEST_PUB_DEFAUT.tauxConversion;
+    el.budgetProduit.textContent = p.nom;
+    majBudget();
+    el.fenetreBudget.showModal();
+  }
+
+  [el.budgetTest, el.budgetCpc, el.budgetConversion].forEach((champ) => champ.addEventListener('input', majBudget));
+  // On mémorise les hypothèses dans le produit quand la saisie est terminée.
+  el.fenetreBudget.addEventListener('change', () => {
+    const avant = produits;
+    produits = produits.map((p) => (p.id === idBudget ? Object.assign({}, p, { testPub: lireBudget() }) : p));
+    if (!sauvegarder()) produits = avant;
+  });
 
   // ---------- Comparaison ----------
   function ouvrirComparaison() {

@@ -183,6 +183,70 @@
     return { total: borner(total, 0, 100), details, verdict: verdict(total) };
   }
 
+
+  /** Hypothèses de départ du test publicitaire (à remplacer par vos vrais chiffres dès que vous en avez). */
+  const TEST_PUB_DEFAUT = {
+    budgetTest: 40,        // € dépensés en pub pour tester le produit
+    cpc: 0.5,              // coût d'un clic (€) : hypothèse prudente pour une pub Meta ou TikTok
+    tauxConversion: 1.5,   // % de visiteurs qui achètent : hypothèse courante pour une boutique neuve
+    multiplicateurArret: 2, // règle d'arrêt : on coupe si on dépense 2 × le budget pub max par vente sans vente
+  };
+
+  /**
+   * Calculateur de budget pub : que peut-on attendre d'un test à N euros ?
+   * Part de la marge avant pub (= budget pub max par vente de calculerFinances).
+   */
+  function calculerBudgetTest(produit, options) {
+    const f = calculerFinances(produit);
+    const o = options || {};
+    const budget = nombreOuDefaut(o.budgetTest, TEST_PUB_DEFAUT.budgetTest);
+    const cpc = nombreOuDefaut(o.cpc, TEST_PUB_DEFAUT.cpc);
+    const taux = nombreOuDefaut(o.tauxConversion, TEST_PUB_DEFAUT.tauxConversion);
+    const margeAvantPub = f.budgetPubMax; // ce qu'on peut payer en pub pour UNE vente sans perdre d'argent
+
+    if (!(margeAvantPub > 0)) {
+      return {
+        valide: false, margeAvantPub: arrondi2(margeAvantPub),
+        verdict: { cle: 'impossible', libelle: 'Prix trop bas : sans pub, la vente ne rapporte déjà rien' },
+      };
+    }
+    if (!(cpc > 0) || !(taux > 0) || !(budget > 0)) {
+      return {
+        valide: false, margeAvantPub: arrondi2(margeAvantPub),
+        verdict: { cle: 'incomplet', libelle: 'Renseignez un budget, un coût par clic et un taux de conversion supérieurs à 0' },
+      };
+    }
+
+    const clics = Math.floor(budget / cpc);
+    const ventesAttendues = clics * (taux / 100);
+    const cpaEstime = cpc / (taux / 100);                 // coût pub pour obtenir 1 vente
+    const tauxMinimum = (cpc / margeAvantPub) * 100;      // taux de conversion à atteindre pour ne pas perdre
+    const seuilArret = margeAvantPub * TEST_PUB_DEFAUT.multiplicateurArret;
+    const risqueZeroVente = Math.pow(1 - taux / 100, clics) * 100;
+
+    let verdictTest;
+    if (cpaEstime <= margeAvantPub * 0.7) verdictTest = { cle: 'bon', libelle: 'Rentable avec ces hypothèses' };
+    else if (cpaEstime <= margeAvantPub) verdictTest = { cle: 'limite', libelle: 'À la limite : très peu de marge de sécurité' };
+    else verdictTest = { cle: 'mauvais', libelle: 'Perdant avec ces hypothèses' };
+
+    return {
+      valide: true,
+      budget: arrondi2(budget),
+      margeAvantPub: arrondi2(margeAvantPub),
+      clics,
+      ventesAttendues: Math.round(ventesAttendues * 100) / 100,
+      cpaEstime: arrondi2(cpaEstime),
+      tauxMinimum: Math.round(tauxMinimum * 100) / 100,
+      resultatAttendu: arrondi2(ventesAttendues * margeAvantPub - budget),
+      ventesPourAmortir: Math.round((budget / margeAvantPub) * 100) / 100,
+      seuilArret: arrondi2(seuilArret),
+      clicsAvantArret: Math.floor(seuilArret / cpc),
+      budgetMinimumConseille: arrondi2(seuilArret),
+      risqueZeroVente: Math.round(risqueZeroVente),
+      verdict: verdictTest,
+    };
+  }
+
   /** Renvoie une copie des produits enrichis (finances + score), triée selon le critère demandé. */
   function analyserEtTrier(produits, tri) {
     const liste = (produits || []).map(function (p) {
@@ -208,6 +272,8 @@
     calculerPrixConseille,
     calculerFinances,
     calculerScore,
+    TEST_PUB_DEFAUT,
+    calculerBudgetTest,
     analyserEtTrier,
   };
 

@@ -365,3 +365,9 @@ legend { font-weight: 750; font-size: .95rem; margin-bottom: 10px; padding: 0; c
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* Calculateur de budget pub */
+.budget-verdict { margin: 14px 0; padding: 12px 14px; border-radius: 10px; font-weight: 700; }
+.budget-verdict--bon { background: var(--succes-fond); color: var(--succes); }
+.budget-verdict--limite, .budget-verdict--incomplet { background: var(--alerte-fond); color: var(--alerte); }
+.budget-verdict--mauvais, .budget-verdict--impossible { background: var(--danger-fond); color: var(--danger); }

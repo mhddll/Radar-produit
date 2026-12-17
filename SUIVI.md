@@ -16,6 +16,7 @@ Si on est en avance, les jours restants servent au rattrapage et à préparer le
 | J1 | 14/12/2026 | 3 h 00 | ≈ 1 h 40 (16 h 40 → 17 h 40, 21 h 40 → 22 h 00, 23 h 30 → 23 h 45) | 1 h 20 → reporté au J2 | J1 terminé (1.1 à 1.5) ; 2.1 fait ; 2.2 bien avancé (masseur en U : coût réel vers la France) |
 | J2 | 15/12/2026 | **4 h 20** (3 h + 1 h 20 reportées) | ≈ 45 min (soir : nouvelle piste trophées 3D, négociation à 20 €, ajout dans Radar Produits) | 3 h 35 → reporté au J3 | Trophée ajouté (score 66 à 50 €, 77 à 59,90 €) ; 2.2 à 2.5 restent à faire |
 | J3 | 16/12/2026 | **6 h 35** (3 h + 3 h 35 reportées) | ≈ 3 h 05 (16 h 17 → 19 h 41, estimation, pauses déduites) | ≈ 3 h 30 → reporté au J4 | 3.4 fait ; 3.1 au brouillon (écran 5/9 : activité « Vente à distance » ; doublon SIREN et adresse à régler avant validation) ; concurrents trophées ; piste NFC (e-mail envoyé au designer) |
+| J4 | 17/12/2026 | **6 h 30** (3 h + 3 h 30 reportées de J3) | en cours | à mettre à jour ce soir | Calculateur de budget pub développé et testé (12 tests OK) ; à tester par l'utilisateur (4.3). Travail de la nuit du 16 au 17 (nom Kalmo, piste valise, clé API CJ, message au designer) non encore compté : l'utilisateur doit déclarer sa durée. |
 
 ---
 
@@ -47,7 +48,7 @@ Produits : ceinture chauffante et massante, lampe réveil simulateur d'aube, mas
 ### J4 : la marque, et le calculateur de budget pub (3 h)
 - [ ] 4.1 Trouver 10 idées de nom de marque, puis vérifier que le nom de domaine, le compte Instagram et le compte TikTok sont libres, et que la marque n'est pas déposée (base gratuite de l'INPI). **(1 h 30)**
 - [ ] 4.2 Créer le logo sur Canva (gratuit). **(1 h)**
-- [ ] 4.3 Tester le calculateur de budget pub que j'ajoute à Radar Produits. **(30 min)**
+- [ ] 4.3 Tester le calculateur de budget pub (bouton « Budget pub » sur chaque produit de Radar Produits, en ligne après la mise à jour). **(30 min)** *Développé et testé le 17/12 : 12 tests OK.*
 
 ### J5 : la boutique (3 h)
 - [ ] 5.1 Ouvrir l'essai gratuit Shopify et installer le thème Dawn (gratuit). **(45 min)**
@@ -304,3 +305,12 @@ OmniRoute est installé dans l'environnement cloud, mais **non branché** (aucun
 - **Piste suivante :** clé API CJ (Mon CJ → Authorization → API, sur la version ordinateur du site), à coller dans un formulaire sécurisé, jamais dans le chat. Sinon : 3 captures de fiches de valises dans l'application CJ (prix, livraison France, poids, délai).
 - **Toujours en attente :** micro-entreprise (SIREN et adresse), pages légales 3.3, réponse du designer sur le support NFC.
 - **Temps :** J3 terminé vers 3 h 05 + travail de la soirée (non compté précisément). Report au J4 à confirmer le matin.
+
+
+---
+
+## 🧮 Calculateur de budget pub (17/12/2026)
+
+Bouton **« Budget pub »** sur chaque produit de Radar Produits. Hypothèses modifiables (mémorisées dans le navigateur) : budget du test (défaut 40 €), coût d'un clic (0,50 €), taux d'achat (1,5 %). Ce sont des hypothèses de départ, à remplacer par les vrais chiffres de Meta/TikTok.
+Résultats : pub max par vente sans perdre d'argent, ventes attendues, coût pub estimé par vente, taux d'achat minimum, résultat attendu du test, risque de 0 vente par simple malchance, règle d'arrêt (couper à 2 × la pub max par vente sans vente) et budget minimum pour un test fiable.
+Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,86 €, règle d'arrêt 75,72 €. Un test à 40 € a ≈ 30 % de risque de ne donner aucune vente par pur hasard : il est trop petit pour conclure.

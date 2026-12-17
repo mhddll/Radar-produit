@@ -81,3 +81,30 @@ test('classement par potentiel', () => {
   assert.ok(tries[0].finances && tries[0].score, 'les produits sont enrichis');
   assert.equal(liste[0].finances, undefined, 'la liste d’origine n’est pas modifiée');
 });
+
+test('budget pub : exemple du support NFC à 59,90 €', () => {
+  const r = C.calculerBudgetTest({ prixFournisseur: 15, livraison: 5, pubParVente: 15, prixVente: 59.9 }, { budgetTest: 40 });
+  assert.equal(r.valide, true);
+  assert.equal(r.margeAvantPub, 37.86);   // 59,90 − 20 − (59,90 × 2,9 % + 0,30)
+  assert.equal(r.clics, 80);              // 40 € / 0,50 €
+  assert.equal(r.ventesAttendues, 1.2);   // 80 clics × 1,5 %
+  assert.equal(r.cpaEstime, 33.33);       // 0,50 / 1,5 %
+  assert.equal(r.seuilArret, 75.72);      // 2 × 37,86
+  assert.equal(r.risqueZeroVente, 30);    // 98,5 % ^ 80 ≈ 30 %
+  assert.equal(r.verdict.cle, 'limite');
+});
+
+test('budget pub : prix trop bas = impossible, jamais de division par zéro', () => {
+  const bas = C.calculerBudgetTest({ prixFournisseur: 50, livraison: 10, prixVente: 40 });
+  assert.equal(bas.valide, false);
+  assert.equal(bas.verdict.cle, 'impossible');
+  const nul = C.calculerBudgetTest({ prixFournisseur: 10, livraison: 3, prixVente: 40 }, { tauxConversion: '0' });
+  assert.equal(nul.valide, false);
+  assert.equal(nul.verdict.cle, 'incomplet');
+});
+
+test('budget pub : accepte la virgule française et reste rentable si le CPA est bas', () => {
+  const r = C.calculerBudgetTest({ prixFournisseur: 10, livraison: 3, prixVente: 49.9 }, { budgetTest: '40', cpc: '0,3', tauxConversion: '3' });
+  assert.equal(r.verdict.cle, 'bon');
+  assert.ok(r.resultatAttendu > 0);
+});
