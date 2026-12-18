@@ -365,3 +365,9 @@ Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,8
 - Marque européenne MALENO n° 011595261, déposée le 23/05/2013, titulaire société espagnole d'export de fruits, classes 31, 35, 39, statut « Marque enregistrée ». Renouvellement non vérifié (échéance 23/05/2023).
 - Conclusion : risque faible pour vendre des objets sous ce nom. Ne PAS déposer la marque à l'INPI pour l'instant (opposition possible en classe 35). Choix A (garder Maleno) recommandé, décision de l'utilisateur à confirmer.
 - À faire : vérifier le renouvellement sur EUIPO (gratuit), voir le prix réel de maleno.fr avant tout paiement.
+
+## Objectif de la semaine du 18/12 : TikTok Shop avec des produits de coiffure (décision de l'utilisateur)
+- Idée : l'utilisateur est coiffeur avec une page TikTok de coiffure. Il montre les produits en vidéo et les vend sur TikTok Shop (fournisseur CJdropshipping). Boutiques Shopify plus tard.
+- Bloquant : TikTok Shop France demande un SIRET (étape 3.1 à passer en priorité, après discussion avec le père sur l'adresse).
+- Règles de choix produit : accessoires et outils (brosses, capes, peignes, pinces, valise), éviter cosmétiques (règlement UE) et appareils électriques non CE, pas de contrefaçon de marques ; entrepôt Europe de préférence (retards = sanctions TikTok).
+- Échantillons : 20 à 30 € maximum, à valider avant achat.
