@@ -373,3 +373,9 @@ Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,8
 - Bloquant : TikTok Shop France demande un SIRET (étape 3.1 à passer en priorité, après discussion avec le père sur l'adresse).
 - Règles de choix produit : accessoires et outils (brosses, capes, peignes, pinces, valise), éviter cosmétiques (règlement UE) et appareils électriques non CE, pas de contrefaçon de marques ; entrepôt Europe de préférence (retards = sanctions TikTok).
 - Échantillons : 20 à 30 € maximum, à valider avant achat.
+
+## Rendez-vous Hassan du 20/12/2026 (résumé déclaré par l'utilisateur, chiffres à confirmer par écrit)
+- Fait : cahier des charges complet, mesures prises. Hassan ajoute des **LED** sur le médaillon logo.
+- Prix annoncés (oralement) : matière 25 €/kg (≈ 400 g par pièce, poids à confirmer en pesant le prototype) + 10 € de machine ; cahier des charges 30 € ; prototype ≈ 40 € (le 1er un peu plus cher), puis ≈ 40 €.
+- Écart à clarifier : formule 400 g × 25 €/kg = 10 € + 10 € machine = **20 €**, alors que l'utilisateur retient 40 € la pièce. À demander par écrit à Hassan : prix du prototype, prix de la pièce en série, coût des LED, fichiers 3D, délai.
+- Calcul Radar (prix 59,90 €, livraison 5 €, pub 15 €, frais paiement 2,04 €) : pièce à 20 € → marge ≈ 17,86 € ; pièce à 40 € → ≈ -2,14 € (perdant). Prix 79,90 € avec LED et pièce à 40 € → ≈ 17,28 €. Le prix de vente n'est pas testé.
