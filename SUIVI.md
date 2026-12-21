@@ -382,3 +382,8 @@ Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,8
 - Calcul Radar (prix 59,90 €, livraison 5 €, pub 15 €, frais paiement 2,04 €) : pièce à 20 € → marge ≈ 17,86 € ; pièce à 40 € → ≈ -2,14 € (perdant). Prix 79,90 € avec LED et pièce à 40 € → ≈ 17,28 €. Le prix de vente n'est pas testé.
 
 - Remises annoncées par Hassan (oral) : -15 % si plusieurs pièces, -20 % à 10 pièces. À confirmer par écrit (sur tout le prix ou la matière seule ?).
+
+## Micro-entreprise : le numéro SIREN existe déjà (21/12/2026, 13 h 57)
+- Le guichet unique refuse la création : le SIREN saisi correspond à une entreprise déjà ACTIVE. Une recherche publique (Google, résultats sociétés) indique un entrepreneur individuel au nom de l'utilisateur, activité NAF 4799A « vente à domicile », mise à jour du 5/11/2025.
+- Conclusion : l'utilisateur a DÉJÀ une micro-entreprise, donc déjà un SIRET. Ne pas en créer une deuxième : faire une modification (activité de vente en ligne, nom commercial Maleno, adresse) via « Mes formalités ».
+- À vérifier : statut « en activité » sur annuaire-entreprises.data.gouv.fr, déclarations de chiffre d'affaires à 0 € sur autoentrepreneur.urssaf.fr depuis la création, attestation INSEE (utile pour TikTok Shop).
