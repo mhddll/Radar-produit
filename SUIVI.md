@@ -396,3 +396,10 @@ Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,8
 - Hassan conseille un brevet et la création d'une micro-entreprise. L'utilisateur a déjà un SIREN actif : il faut modifier, pas créer.
 - Brevet : pas de précipitation. Ne pas montrer le support en public (vidéo TikTok du produit) avant décision. Pistes moins chères à étudier : dessin et modèle INPI (apparence). Les coûts exacts sont à vérifier sur inpi.fr avant toute décision.
 - À obtenir par écrit : ce que couvrent les 40 €, prix du prototype et des pièces, remises, coût des LED, propriété des fichiers 3D.
+
+## Micro-entreprise : point du 26/12/2026 (d'après l'échange vocal, non vérifié ligne par ligne)
+- L'entreprise existante (SIREN actif, entrepreneur individuel, créée le 5/11/2025, ancienne mission sans aucun revenu) est bien celle de l'utilisateur : on la MODIFIE, on n'en crée pas une autre.
+- Brouillon « Modification Maleno » ouvert sur le guichet unique (formalités) : adresse de chez lui, téléphone et e-mail à mettre à jour ; activité (vente en ligne) et nom commercial Maleno à ajouter ; ne rien valider sans relecture.
+- Blocage prévisible : la signature finale demande un certificat qualifié ou FranceConnect+. L'utilisateur est de nationalité italienne, sans pièce d'identité française valide : il faudra sans doute une signature électronique qualifiée payante (environ 15 € l'unité d'après des sites vendeurs, à vérifier : « qualifiée » et non « avancée »). Dépense à valider avec l'utilisateur avant paiement. Piste gratuite à vérifier d'abord : assistance du guichet unique.
+- Domiciliation à Paris (20 € par mois) : non retenue pour l'instant ; adresse perso gardée (diffusion partielle déjà active d'après l'utilisateur).
+- À faire : vérifier sur autoentrepreneur.urssaf.fr les déclarations de CA à 0 € depuis novembre 2025.
