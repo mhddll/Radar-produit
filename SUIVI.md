@@ -390,3 +390,9 @@ Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,8
 - Le guichet unique refuse la création : le SIREN saisi correspond à une entreprise déjà ACTIVE. Une recherche publique (Google, résultats sociétés) indique un entrepreneur individuel au nom de l'utilisateur, activité NAF 4799A « vente à domicile », mise à jour du 5/11/2025.
 - Conclusion : l'utilisateur a DÉJÀ une micro-entreprise, donc déjà un SIRET. Ne pas en créer une deuxième : faire une modification (activité de vente en ligne, nom commercial Maleno, adresse) via « Mes formalités ».
 - À vérifier : statut « en activité » sur annuaire-entreprises.data.gouv.fr, déclarations de chiffre d'affaires à 0 € sur autoentrepreneur.urssaf.fr depuis la création, attestation INSEE (utile pour TikTok Shop).
+
+## Hassan : paiement et conseils (26/12/2026, déclaré par l'utilisateur)
+- Puces NFC remises à Hassan + 40 € payés (cahier des charges, d'après l'utilisateur ; couverture exacte à confirmer par écrit : prototype non inclus, prévu en janvier).
+- Hassan conseille un brevet et la création d'une micro-entreprise. L'utilisateur a déjà un SIREN actif : il faut modifier, pas créer.
+- Brevet : pas de précipitation. Ne pas montrer le support en public (vidéo TikTok du produit) avant décision. Pistes moins chères à étudier : dessin et modèle INPI (apparence). Les coûts exacts sont à vérifier sur inpi.fr avant toute décision.
+- À obtenir par écrit : ce que couvrent les 40 €, prix du prototype et des pièces, remises, coût des LED, propriété des fichiers 3D.
