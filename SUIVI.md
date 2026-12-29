@@ -403,3 +403,9 @@ Exemple support NFC à 59,90 € (coût 15 € + 5 € livraison) : pub max 37,8
 - Blocage prévisible : la signature finale demande un certificat qualifié ou FranceConnect+. L'utilisateur est de nationalité italienne, sans pièce d'identité française valide : il faudra sans doute une signature électronique qualifiée payante (environ 15 € l'unité d'après des sites vendeurs, à vérifier : « qualifiée » et non « avancée »). Dépense à valider avec l'utilisateur avant paiement. Piste gratuite à vérifier d'abord : assistance du guichet unique.
 - Domiciliation à Paris (20 € par mois) : non retenue pour l'instant ; adresse perso gardée (diffusion partielle déjà active d'après l'utilisateur).
 - À faire : vérifier sur autoentrepreneur.urssaf.fr les déclarations de CA à 0 € depuis novembre 2025.
+
+## Recherche fournisseur Alibaba : valise à outils (29/12/2026)
+- L'utilisateur a trouvé deux annonces de valise à outils sur roulettes : (1) MOQ 500 à environ 50 € (image probablement de synthèse, écartée) ; (2) « 899 PCS », 37,83 € l'unité, MOQ 1, 61 ventes, fournisseur d'un an, livraison annoncée avant le 13/02 (environ 6 semaines).
+- Message d'approche en anglais préparé (échantillon, prix à 10 pièces, logo, poids, DDP, CE, dropshipping, entrepôt UE, Trade Assurance).
+- Décision en attente : produit hors coiffure ; délai de 6 semaines peu compatible avec TikTok Shop. Prochaines données à obtenir : total à la commande (transport, taxes), 2 à 3 prix concurrents (Amazon.fr, Cdiscount), poids du colis. Échantillon unique seulement après validation du coût total.
+- Rappel : importer en micro-entreprise demande un numéro EORI et la TVA à l'importation n'est pas récupérable en franchise de TVA.
